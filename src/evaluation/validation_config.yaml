@@ -1,0 +1,72 @@
+# ============================================================
+# validation_config_quick.yaml
+# 配套 validation_pipeline_v4_fixed.py 使用
+# ============================================================
+ 
+run_name: NLRP3_7PZC_MCC950_QuickTest
+receptor_pdbqt: /home/dll/NLRP3_2/src/receptor/NLRP3_7PZC_chainA_v2.pdbqt
+receptor_pdb:   /home/dll/NLRP3_2/src/receptor/7PZC_chainA_protein_only.pdb
+input_csv:      /home/dll/NLRP3_2/data/final_top2000_by_score.csv
+output_dir:     /home/dll/NLRP3_2/test_results
+ 
+# ── 对接盒子 (来自 7PZC 晶体 CRID3 质心) ────────────
+box_center: [192.9, 204.7, 119.7]
+box_size: [20, 20, 20]
+binding_cutoff: -7.0
+ 
+# ── 体系构建 ─────────────────────────────────────────
+center_protein: true
+box_distance: 1.8
+box_type: dodecahedron
+ 
+# ── ADMET ────────────────────────────────────────────
+admet_hard_filter: true
+use_api: false
+admetlab_key: null
+ 
+# ── Vina 对接 ────────────────────────────────────────
+vina_executable: vina
+exhaustiveness: 32
+ 
+# ── GNINA (跳过) ─────────────────────────────────────
+run_gnina: false
+gnina_executable: gnina
+ 
+# ── GROMACS MD ───────────────────────────────────────
+run_md: false
+gmx_executable: /home/dll/miniconda3/envs/gmx_cuda/bin/gmx
+acpype_executable: /home/dll/miniconda3/envs/nlrp3/bin/acpype
+md_top_n: 1
+gpu_id: '0'
+n_threads: 8
+final_top_n: 1
+ 
+# ── MD 时长 (快速验证 5ns) ───────────────────────────
+md_total_time: 100
+ 
+# ── MD 稳定性熔断 ────────────────────────────────────
+md_stability_check:
+  enabled: true
+  threshold_rmsd: 8.0     # 前 N 帧平均 RMSD > 此值则熔断
+  frame_limit: 20         # 检查前 20 帧
+ 
+# ── MM-PBSA (快速模式跳过) ───────────────────────────
+run_mmpbsa: false
+mmpbsa_executable: /home/dll/miniconda3/envs/nlrp3/bin/gmx_MMPBSA
+mmpbsa_startframe: 20
+mmpbsa_endframe: 100
+mmpbsa_interval: 1
+ 
+# ── 评分权重 ─────────────────────────────────────────
+# 修复说明:
+#   ligand_retention 现在基于 口袋质心(非整体蛋白质心)
+#   pocket_rmsd_score 现在是真正的口袋 RMSD(非整体骨架)
+#   md_stability (配体RMSD) 现在拟合口袋骨架(非整体骨架)
+scorer_weights:
+  admet_score: 0.15
+  vina_score_norm: 0.35
+  ligand_retention: 0.20
+  pocket_rmsd_score: 0.10
+  md_stability: 0.00       # 由 ligand_retention 替代
+  md_hbond: 0.10
+  mmpbsa_norm: 0.00

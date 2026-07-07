@@ -1,0 +1,147 @@
+23:00:40 [INFO] 
+======================================================================
+23:00:40 [INFO] 多层次计算验证管线启动
+23:00:40 [INFO]   输出目录: /home/dll/NLRP3_2/test_results/NLRP3_7PZC_CRID3_Control_20260323_230040
+23:00:40 [INFO] ======================================================================
+23:00:40 [INFO] 
+[输入] 1 个候选分子
+23:00:40 [INFO] 
+────────────────────────────────────────────────────────────
+23:00:40 [INFO] [Stage 1/4] ADMET 评估
+23:00:40 [INFO] ────────────────────────────────────────────────────────────
+23:00:40 [INFO] ADMET 评估: 1 个分子 (API=False)
+ADMET 本地计算:   0%|          | 0/1 [00:00<?, ?it/s]ADMET 本地计算: 100%|██████████| 1/1 [00:00<00:00, 119.78it/s]
+23:00:40 [INFO]   ADMET 评估完成: 有效=1, PAINS命中=0
+23:00:40 [INFO]   ADMET 硬截断: 1 → 1 (0 过滤)
+23:00:40 [INFO]   ✅ ADMET 后: 1 个分子
+23:00:40 [INFO] 
+────────────────────────────────────────────────────────────
+23:00:40 [INFO] [Stage 2/4] AutoDock Vina 对接
+23:00:40 [INFO] ────────────────────────────────────────────────────────────
+23:00:40 [INFO]   Vina 模式: Python bindings
+23:00:40 [INFO] 
+[Docking] AutoDock Vina 批量对接: 1 个分子
+23:00:40 [INFO]   结合能截断: -7.0 kcal/mol
+23:00:40 [INFO]   exhaustiveness=16, modes=9
+Vina 对接:   0%|          | 0/1 [00:00<?, ?it/s]Vina 对接: 100%|██████████| 1/1 [00:27<00:00, 27.65s/it]Vina 对接: 100%|██████████| 1/1 [00:27<00:00, 27.66s/it]
+23:01:07 [INFO]   对接完成: 1/1 成功, 耗时 27.7s
+23:01:07 [INFO]   分值范围: -9.54 ~ -9.54 kcal/mol
+23:01:07 [INFO]   通过截断 (-7.0): 1/1
+23:01:07 [INFO]   Vina 过滤: 1 → 1 (截断=-7.0 kcal/mol)
+23:01:07 [INFO] 
+────────────────────────────────────────────────────────────
+23:01:07 [INFO] [Stage 3/4] GROMACS MD (top 1)
+23:01:07 [INFO] ────────────────────────────────────────────────────────────
+23:01:07 [INFO] GROMACS 可用: :-) GROMACS - gmx, 2025.4-conda_forge (-:
+23:01:09 [INFO]   gmx_MMPBSA 可用: gmx_MMPBSA
+23:01:09 [INFO] 
+[MD] 批量 GROMACS MD: 1 个分子
+23:01:09 [INFO] 
+───────────────────────────────────────────────────────
+23:01:09 [INFO]   MD 流水线开始: mol_00000
+23:01:09 [INFO] ───────────────────────────────────────────────────────
+23:01:09 [INFO]   [1/8] 配体 GAFF2 拓扑 (acpype)
+23:03:13 [INFO]   [mol_00000] GRO 坐标单位已从 Å 转换为 nm
+23:03:13 [INFO]   [mol_00000] 配体拓扑就绪: mol_00000_GMX.itp, mol_00000_GMX.gro
+23:03:13 [INFO]   配体残基名: MOL
+23:03:13 [INFO]   [2/8] 蛋白拓扑 (pdb2gmx, amber99sb-ildn)
+23:03:14 [INFO]   pdb2gmx 完成: /home/dll/NLRP3_2/test_results/NLRP3_7PZC_CRID3_Control_20260323_230040/md_work/mol_00000/protein.gro
+23:03:14 [INFO]   检测到对接姿态: mol_00000_out.pdbqt
+23:03:14 [INFO]   转换 PDBQT → GRO: mol_00000_out.pdbqt
+23:03:14 [INFO]   PDBQT 重原子: 30 个，坐标范围 x=[19.141, 19.687] nm
+23:03:14 [INFO]   坐标系对齐: 609 个 CA 原子, 对齐 RMSD=0.005 Å
+23:03:14 [INFO]   对齐后配体中心(nm): [19.371, 20.439, 12.091]
+23:03:14 [INFO]   ✅ 对齐后配体距蛋白CA质心 21.6 Å（合理）
+23:03:14 [INFO]   PDBQT 配体中心(nm): [19.37072832 20.43946214 12.09064465]
+23:03:14 [INFO]   acpype GRO 重原子中心(nm): [ 0.0825     -0.0078     -0.01176667]
+23:03:14 [INFO]   修正后配体中心(nm): [19.37072832 20.43946214 12.09064465]
+23:03:14 [INFO]   配体中心距对接盒子中心: 11.3 Å
+23:03:14 [INFO]   ✅ PDBQT→GRO 成功: 坐标直接来自 Vina 对接位置
+23:03:14 [INFO]   ✅ 使用 Vina 对接姿态作为配体初始坐标 (47 原子)
+23:03:14 [INFO]   [3/8] 构建蛋白-配体复合物 GRO
+23:03:14 [INFO]   配体残基名: MOL
+23:03:14 [INFO]   complex.gro: 蛋白 16153 + 配体 47 = 16200 原子
+23:03:14 [INFO]   ITP moleculetype 名称: mol_00000 (GRO 残基名: MOL)
+23:03:14 [INFO]   主 itp 写回完成: 480 行
+23:03:14 [INFO]   atomtypes itp 写出: mol_00000_GMX_atomtypes.itp (18 行)
+23:03:14 [INFO]   posre itp 已复制: posre_mol_00000.itp
+23:03:14 [INFO]   topol.top 更新完成
+23:03:14 [INFO]   [4/8] 溶剂化 + 加离子 (TIP3P, 0.15M NaCl)
+23:03:14 [INFO]   盒子向量: 14.763 x 14.763 x 10.439 nm
+23:03:15 [INFO]   solv.gro 中统计到 SOL 水分子: 69201 个
+23:03:15 [INFO]   topol.top SOL 数量已更新为: 69201
+23:03:17 [INFO]   [5/8] 生成 index.ndx
+23:03:18 [INFO]   make_ndx Step1: Protein=1, MOL=13, Water=16, Ion=19, Water_and_ions=20, max_group=20
+23:03:23 [INFO]   ✅ index.ndx 已创建 Protein_LIG 组 (编号=21)
+23:03:23 [INFO]   ✅ index.ndx 包含 Water_and_ions 组
+23:03:23 [INFO]   [6/8] 能量最小化 (EM)
+23:07:34 [INFO]   ✅ EM 完成
+23:07:34 [INFO]   [7/8-a] NVT 平衡 (100 ps, 300K)
+23:08:42 [INFO]   ✅ NVT 完成
+23:08:42 [INFO]   [7/8-b] NPT 平衡 (100 ps, 1 bar)
+23:10:37 [INFO]   ✅ NPT 完成
+23:10:37 [INFO]   [8/8] 生产 MD [1 ns] (GPU:0)
+23:26:48 [INFO]   ✅ 生产 MD 完成
+23:26:48 [INFO]   分析轨迹...
+23:27:37 [INFO]   配体 RMSD: 1.54 ± 0.55 Å (来自 gmx rms, nm×10)
+23:28:14 [INFO] Gromacs version   : b'VERSION 2025.4-conda_forge'
+23:28:14 [INFO] tpx version       : 137
+23:28:14 [INFO] tpx generation    : 28
+23:28:14 [INFO] tpx precision     : 4
+23:28:14 [INFO] tpx file_tag      : b'release'
+23:28:14 [INFO] tpx natoms        : 222953
+23:28:14 [INFO] tpx ngtc          : 2
+23:28:14 [INFO] tpx fep_state     : 0
+23:28:14 [INFO] tpx lambda        : 0.0
+23:28:16 [INFO] The attribute(s) masses, types have already been read from the topology file. The guesser will only guess empty values for this attribute, if any exists. To overwrite it by completely guessed values, you can pass the attribute to the force_guess parameter instead of the to_guess one
+23:28:16 [INFO] There is no empty types values. Guesser did not guess any new values for types attribute
+23:28:16 [INFO] There is no empty masses values. Guesser did not guess any new values for masses attribute
+23:28:45 [INFO] Choosing frames to analyze
+23:28:45 [INFO] Starting preparation
+23:29:26 [INFO] Finishing up
+23:29:26 [INFO]   氢键 (MDAnalysis): 0.00 ± 0.00 (max=0)
+23:29:26 [INFO]   [后处理] MM-PBSA 结合自由能计算
+23:29:26 [INFO]   MM-PBSA 组: Protein=1, MOL=13
+23:29:39 [INFO]   运行 MM-PBSA (frames 1~1000 step 10, 共 100 帧)...
+23:29:39 [INFO]   MM-PBSA 注入 GMX 路径: /home/dll/miniconda3/envs/gmx_cuda/bin
+01:29:39 [WARNING]   gmx_MMPBSA 超时 (7200s)
+01:29:39 [INFO]   ✅ mol_00000 完成 | RMSD=1.54±0.55 Å | HBond=0.0 | 姿态=Docking
+01:29:39 [INFO] [MD] 完成: 1/1 成功
+01:29:39 [INFO] 
+────────────────────────────────────────────────────────────
+01:29:39 [INFO] [Stage 4/4] 综合评分排名
+01:29:39 [INFO] ────────────────────────────────────────────────────────────
+01:29:39 [INFO]   评分: GNINA 维度无数据，权重重新归一化
+01:29:39 [INFO]   评分: MM-PBSA 维度无数据，权重重新归一化
+01:29:39 [INFO]   有效权重: {'admet_score': '0.214', 'vina_score_norm': '0.429', 'md_stability': '0.214', 'md_hbond': '0.143'}
+01:29:39 [INFO] 
+======================================================================
+01:29:39 [INFO] 🏆 最终候选化合物 Top 1
+01:29:39 [INFO] ======================================================================
+01:29:39 [INFO]   报告已保存: /home/dll/NLRP3_2/test_results/NLRP3_7PZC_CRID3_Control_20260323_230040/final_top20_candidates.csv
+/home/dll/miniconda3/envs/nlrp3/lib/python3.10/site-packages/seaborn/rcmod.py:82: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.
+  if LooseVersion(mpl.__version__) >= "3.0":
+/home/dll/miniconda3/envs/nlrp3/lib/python3.10/site-packages/setuptools/_distutils/version.py:336: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.
+  other = LooseVersion(other)
+/home/dll/miniconda3/envs/nlrp3/lib/python3.10/site-packages/seaborn/cm.py:1582: MatplotlibDeprecationWarning: The register_cmap function was deprecated in Matplotlib 3.7 and will be removed two minor releases later. Use ``matplotlib.colormaps.register(name)`` instead.
+  mpl_cm.register_cmap(_name, _cmap)
+/home/dll/miniconda3/envs/nlrp3/lib/python3.10/site-packages/seaborn/cm.py:1583: MatplotlibDeprecationWarning: The register_cmap function was deprecated in Matplotlib 3.7 and will be removed two minor releases later. Use ``matplotlib.colormaps.register(name)`` instead.
+  mpl_cm.register_cmap(_name + "_r", _cmap_r)
+01:29:40 [INFO] 
+[Report] 生成可视化报告...
+01:29:47 [INFO] 
+======================================================================
+01:29:47 [INFO] ✅ 验证管线完成
+01:29:47 [INFO]    最终候选: 1 个
+01:29:47 [INFO]    结果目录: /home/dll/NLRP3_2/test_results/NLRP3_7PZC_CRID3_Control_20260323_230040
+01:29:47 [INFO] ======================================================================
+ final_rank                                                           smiles  composite_score  admet_score  vina_score  rmsd_mean  hbond_mean      MW  LogP   TPSA   QED  Ro5_violations  PAINS  md_success
+          1 Cc1cc(C)cc(N2C(=O)[C@@H]3N=NN(CC(=O)Nc4ccc(Br)cc4F)[C@H]3C2=O)c1            0.505        0.757      -9.540      1.544       0.000 474.290 3.137 94.440 0.690               0  False        True
+  生成 ADMET 概览图...
+  生成 ADMET 雷达图...
+  生成对接结果图...
+  生成 MD 结果图...
+  生成综合排名图...
+  生成 2D 结构网格图...
+  生成 HTML 报告...
+  ✅ HTML 报告: /home/dll/NLRP3_2/test_results/NLRP3_7PZC_CRID3_Control_20260323_230040/validation_report.html

@@ -1,0 +1,113 @@
+09:48:11 [INFO] 
+======================================================================
+09:48:11 [INFO] 多层次计算验证管线启动
+09:48:11 [INFO]   输出目录: /home/dll/NLRP3_2/test_results/NLRP3_7PZC_CRID3_Control_20260323_094811
+09:48:11 [INFO] ======================================================================
+09:48:11 [INFO] 
+[输入] 1 个候选分子
+09:48:11 [INFO] 
+────────────────────────────────────────────────────────────
+09:48:11 [INFO] [Stage 1/4] ADMET 评估
+09:48:11 [INFO] ────────────────────────────────────────────────────────────
+09:48:11 [INFO] ADMET 评估: 1 个分子 (API=False)
+ADMET 本地计算:   0%|          | 0/1 [00:00<?, ?it/s]ADMET 本地计算: 100%|██████████| 1/1 [00:00<00:00, 107.73it/s]
+09:48:11 [INFO]   ADMET 评估完成: 有效=1, PAINS命中=0
+09:48:11 [INFO]   ADMET 硬截断: 1 → 1 (0 过滤)
+09:48:11 [INFO]   ✅ ADMET 后: 1 个分子
+09:48:11 [INFO] 
+────────────────────────────────────────────────────────────
+09:48:11 [INFO] [Stage 2/4] AutoDock Vina 对接
+09:48:11 [INFO] ────────────────────────────────────────────────────────────
+09:48:11 [INFO]   Vina 模式: Python bindings
+09:48:11 [INFO] 
+[Docking] AutoDock Vina 批量对接: 1 个分子
+09:48:11 [INFO]   结合能截断: -7.0 kcal/mol
+09:48:11 [INFO]   exhaustiveness=16, modes=9
+Vina 对接:   0%|          | 0/1 [00:00<?, ?it/s]Vina 对接: 100%|██████████| 1/1 [00:40<00:00, 40.52s/it]Vina 对接: 100%|██████████| 1/1 [00:40<00:00, 40.53s/it]
+09:48:52 [INFO]   对接完成: 1/1 成功, 耗时 40.5s
+09:48:52 [INFO]   分值范围: -10.07 ~ -10.07 kcal/mol
+09:48:52 [INFO]   通过截断 (-7.0): 1/1
+09:48:52 [INFO]   Vina 过滤: 1 → 1 (截断=-7.0 kcal/mol)
+09:48:52 [INFO] 
+────────────────────────────────────────────────────────────
+09:48:52 [INFO] [Stage 3/4] GROMACS MD (top 1)
+09:48:52 [INFO] ────────────────────────────────────────────────────────────
+09:48:52 [INFO] GROMACS 可用: 
+09:48:52 [INFO] 
+[MD] 批量 GROMACS MD: 1 个分子
+09:48:52 [INFO] 
+───────────────────────────────────────────────────────
+09:48:52 [INFO]   MD 流水线开始: mol_00000
+09:48:52 [INFO] ───────────────────────────────────────────────────────
+09:48:52 [INFO]   [1/8] 配体 GAFF2 拓扑 (acpype)
+09:54:21 [INFO]   [mol_00000] GRO 坐标单位已从 Å 转换为 nm
+09:54:21 [INFO]   [mol_00000] 配体拓扑就绪: mol_00000_GMX.itp, mol_00000_GMX.gro
+09:54:21 [INFO]   配体残基名: MOL
+09:54:21 [INFO]   [2/8] 蛋白拓扑 (pdb2gmx, amber99sb-ildn)
+09:54:22 [INFO]   pdb2gmx 完成: /home/dll/NLRP3_2/test_results/NLRP3_7PZC_CRID3_Control_20260323_094811/md_work/mol_00000/protein.gro
+09:54:22 [INFO]   检测到对接姿态: mol_00000_out.pdbqt
+09:54:22 [INFO]   转换 PDBQT → GRO: mol_00000_out.pdbqt
+09:54:22 [INFO]   PDBQT 重原子: 33 个，坐标范围 x=[18.873, 19.642] nm
+09:54:22 [INFO]   坐标系对齐: 609 个 CA 原子, 对齐 RMSD=0.005 Å
+09:54:22 [INFO]   对齐后配体中心(nm): [19.249, 20.540, 12.085]
+09:54:22 [INFO]   ✅ 对齐后配体距蛋白CA质心 21.3 Å（合理）
+09:54:22 [INFO]   PDBQT 配体中心(nm): [19.248566   20.53965003 12.08459874]
+09:54:22 [INFO]   acpype GRO 重原子中心(nm): [0.06115152 0.05115152 0.01842424]
+09:54:22 [INFO]   修正后配体中心(nm): [19.248566   20.53965003 12.08459874]
+09:54:22 [INFO]   配体中心距对接盒子中心: 11.2 Å
+09:54:22 [INFO]   ✅ PDBQT→GRO 成功: 坐标直接来自 Vina 对接位置
+09:54:22 [INFO]   ✅ 使用 Vina 对接姿态作为配体初始坐标 (61 原子)
+09:54:22 [INFO]   [3/8] 构建蛋白-配体复合物 GRO
+09:54:22 [INFO]   配体残基名: MOL
+09:54:22 [INFO]   complex.gro: 蛋白 16153 + 配体 61 = 16214 原子
+09:54:22 [INFO]   ITP moleculetype 名称: mol_00000 (GRO 残基名: MOL)
+09:54:22 [INFO]   主 itp 写回完成: 613 行
+09:54:22 [INFO]   atomtypes itp 写出: mol_00000_GMX_atomtypes.itp (19 行)
+09:54:22 [INFO]   posre itp 已复制: posre_mol_00000.itp
+09:54:22 [INFO]   topol.top 更新完成
+09:54:22 [INFO]   [4/8] 溶剂化 + 加离子 (TIP3P, 0.15M NaCl)
+09:54:22 [INFO]   盒子向量: 14.763 x 14.763 x 10.439 nm
+09:54:23 [INFO]   solv.gro 中统计到 SOL 水分子: 69198 个
+09:54:23 [INFO]   topol.top SOL 数量已更新为: 69198
+09:54:25 [INFO]   [5/8] 生成 index.ndx
+09:54:25 [INFO]   make_ndx Step1: Protein=1, MOL=13, Water=16, Ion=19, Water_and_ions=20, max_group=20
+09:54:31 [INFO]   ✅ index.ndx 已创建 Protein_LIG 组 (编号=21)
+09:54:31 [INFO]   ✅ index.ndx 包含 Water_and_ions 组
+09:54:31 [INFO]   [6/8] 能量最小化 (EM)
+09:58:07 [INFO]   ✅ EM 完成
+09:58:07 [INFO]   [7/8-a] NVT 平衡 (100 ps, 300K)
+09:58:09 [ERROR]   ❌ mol_00000 失败:
+gmx mdrun-nvt 失败 (exit 1)
+--- STDERR (last 2000) ---
+                :-) GROMACS - gmx mdrun, 2025.4-conda_forge (-:
+
+Executable:   /home/dll/miniconda3/envs/nlrp3/bin.AVX2_256/gmx
+Data prefix:  /home/dll/miniconda3/envs/nlrp3
+Working dir:  /home/dll/NLRP3_2/test_results/NLRP3_7PZC_CRID3_Control_20260323_094811/md_work/mol_00000
+Command line:
+  gmx mdrun -v -deffnm nvt -nobackup -ntmpi 1 -ntomp 8 -pin on -nb gpu -pme gpu -pmefft gpu -bonded gpu -update gpu -gpu_id 0
+
+Compiled SIMD is AVX2_256, but CPU also supports AVX_512 (see log).
+The current CPU can measure timings more accurately than the
+09:58:09 [INFO] [MD] 完成: 0/1 成功
+09:58:09 [INFO] 
+────────────────────────────────────────────────────────────
+09:58:09 [INFO] [Stage 4/4] 综合评分排名
+09:58:09 [INFO] ────────────────────────────────────────────────────────────
+09:58:09 [INFO]   评分: GNINA 维度无数据，权重重新归一化
+09:58:09 [INFO]   评分: MD 维度无数据，权重重新归一化
+09:58:09 [INFO]   有效权重: {'admet_score': '0.300', 'vina_score_norm': '0.700'}
+09:58:09 [INFO] 
+======================================================================
+09:58:09 [INFO] 🏆 最终候选化合物 Top 1
+09:58:09 [INFO] ======================================================================
+09:58:09 [INFO]   报告已保存: /home/dll/NLRP3_2/test_results/NLRP3_7PZC_CRID3_Control_20260323_094811/final_top20_candidates.csv
+09:58:09 [INFO]   ⚠️  validation_report.py 未找到，跳过可视化
+09:58:09 [INFO] 
+======================================================================
+09:58:09 [INFO] ✅ 验证管线完成
+09:58:09 [INFO]    最终候选: 1 个
+09:58:09 [INFO]    结果目录: /home/dll/NLRP3_2/test_results/NLRP3_7PZC_CRID3_Control_20260323_094811
+09:58:09 [INFO] ======================================================================
+ final_rank                                                          smiles  composite_score  admet_score  vina_score      MW  LogP    TPSA   QED  Ro5_violations  PAINS  md_success
+          1 O=C(Nc1cc2c(cc1-c1ccco1)CC(CC2)(C)C)NS(=O)(=O)c1ccc(C(C)(C)O)o1            0.526        0.572     -10.068 472.560 4.792 121.780 0.491               0  False       False

@@ -1,0 +1,15 @@
+[INFO   ] Starting gmx_MMPBSA 1.6.4
+[DEBUG  ] WDIR          : /home/dll/NLRP3_2/src/evaluation
+[DEBUG  ] AMBERHOME     : /home/dll/miniconda3/envs/nlrp3
+[DEBUG  ] PYTHON EXE    : /home/dll/miniconda3/envs/nlrp3/bin/python
+[DEBUG  ] PYTHON VERSION: 3.10.12 | packaged by conda-forge | (main, Jun 23 2023, 22:40:32) [GCC 12.3.0]
+[DEBUG  ] MPI           : /usr/bin/mpirun
+[DEBUG  ] ParmEd        : 4.3.0
+[DEBUG  ] OS PLATFORM   : Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39
+[DEBUG  ] OS SYSTEM     : Linux
+[DEBUG  ] OS VERSION    : #1 SMP PREEMPT_DYNAMIC Thu Jun  5 18:30:46 UTC 2025
+[DEBUG  ] OS PROCESSOR  : x86_64
+
+[INFO   ] Command-line
+  gmx_MMPBSA --version
+

@@ -1,0 +1,1190 @@
+REMARK  Name = /home/dll/NLRP3_2/src/receptor/mcc950_crystal.pdb
+REMARK  70 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: S02_2  and  N03_3
+REMARK    2  A    between atoms: S02_2  and  C19_19
+REMARK    3  A    between atoms: N05_5  and  C06_6
+REMARK    4  A    between atoms: C21_21  and  C22_22
+REMARK    5  A    between atoms: C22_22  and  C23_23
+REMARK    6  A    between atoms: C22_22  and  O24_24
+REMARK    7  A    between atoms: C22_22  and  C25_25
+REMARK    8  A    between atoms: S02_30  and  N03_31
+REMARK    9  A    between atoms: S02_30  and  C19_47
+REMARK   10  A    between atoms: N05_33  and  C06_34
+REMARK   11  A    between atoms: C21_49  and  C22_50
+REMARK   12  A    between atoms: C22_50  and  C23_51
+REMARK   13  A    between atoms: C22_50  and  O24_52
+REMARK   14  A    between atoms: C22_50  and  C25_53
+REMARK   15  A    between atoms: S02_58  and  N03_59
+REMARK   16  A    between atoms: S02_58  and  C19_75
+REMARK   17  A    between atoms: N05_61  and  C06_62
+REMARK   18  A    between atoms: C21_77  and  C22_78
+REMARK   19  A    between atoms: C22_78  and  C23_79
+REMARK   20  A    between atoms: C22_78  and  O24_80
+REMARK   21  A    between atoms: C22_78  and  C25_81
+REMARK   22  A    between atoms: S02_86  and  N03_87
+REMARK   23  A    between atoms: S02_86  and  C19_103
+REMARK   24  A    between atoms: N05_89  and  C06_90
+REMARK   25  A    between atoms: C21_105  and  C22_106
+REMARK   26  A    between atoms: C22_106  and  C23_107
+REMARK   27  A    between atoms: C22_106  and  O24_108
+REMARK   28  A    between atoms: C22_106  and  C25_109
+REMARK   29  A    between atoms: S02_114  and  N03_115
+REMARK   30  A    between atoms: S02_114  and  C19_131
+REMARK   31  A    between atoms: N05_117  and  C06_118
+REMARK   32  A    between atoms: C21_133  and  C22_134
+REMARK   33  A    between atoms: C22_134  and  C23_135
+REMARK   34  A    between atoms: C22_134  and  O24_136
+REMARK   35  A    between atoms: C22_134  and  C25_137
+REMARK   36  A    between atoms: S02_142  and  N03_143
+REMARK   37  A    between atoms: S02_142  and  C19_159
+REMARK   38  A    between atoms: N05_145  and  C06_146
+REMARK   39  A    between atoms: C21_161  and  C22_162
+REMARK   40  A    between atoms: C22_162  and  C23_163
+REMARK   41  A    between atoms: C22_162  and  O24_164
+REMARK   42  A    between atoms: C22_162  and  C25_165
+REMARK   43  A    between atoms: S02_170  and  N03_171
+REMARK   44  A    between atoms: S02_170  and  C19_187
+REMARK   45  A    between atoms: N05_173  and  C06_174
+REMARK   46  A    between atoms: C21_189  and  C22_190
+REMARK   47  A    between atoms: C22_190  and  C23_191
+REMARK   48  A    between atoms: C22_190  and  O24_192
+REMARK   49  A    between atoms: C22_190  and  C25_193
+REMARK   50  A    between atoms: S02_198  and  N03_199
+REMARK   51  A    between atoms: S02_198  and  C19_215
+REMARK   52  A    between atoms: N05_201  and  C06_202
+REMARK   53  A    between atoms: C21_217  and  C22_218
+REMARK   54  A    between atoms: C22_218  and  C23_219
+REMARK   55  A    between atoms: C22_218  and  O24_220
+REMARK   56  A    between atoms: C22_218  and  C25_221
+REMARK   57  A    between atoms: S02_226  and  N03_227
+REMARK   58  A    between atoms: S02_226  and  C19_243
+REMARK   59  A    between atoms: N05_229  and  C06_230
+REMARK   60  A    between atoms: C21_245  and  C22_246
+REMARK   61  A    between atoms: C22_246  and  C23_247
+REMARK   62  A    between atoms: C22_246  and  O24_248
+REMARK   63  A    between atoms: C22_246  and  C25_249
+REMARK   64  A    between atoms: S02_254  and  N03_255
+REMARK   65  A    between atoms: S02_254  and  C19_271
+REMARK   66  A    between atoms: N05_257  and  C06_258
+REMARK   67  A    between atoms: C21_273  and  C22_274
+REMARK   68  A    between atoms: C22_274  and  C23_275
+REMARK   69  A    between atoms: C22_274  and  O24_276
+REMARK   70  A    between atoms: C22_274  and  C25_277
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N03 8GI A1102     190.584 204.021 119.171  0.00  0.00    +0.000 N 
+ATOM      2  C04 8GI A1102     191.906 204.118 118.695  0.00  0.00    +0.000 C 
+ATOM      3  N05 8GI A1102     192.543 202.933 118.198  0.00  0.00    +0.000 N 
+ATOM      4  O18 8GI A1102     192.451 205.146 118.737  0.00  0.00    +0.000 OA
+ATOM      5  H   8GI A1102     190.118 203.154 119.139  0.00  0.00    +0.000 HD
+ATOM      6  H   8GI A1102     192.096 202.056 118.186  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   3   7
+ATOM      7  C06 8GI A1102     193.875 203.125 117.722  0.00  0.00    +0.000 A 
+ATOM      8  C07 8GI A1102     194.889 203.509 118.611  0.00  0.00    +0.000 A 
+ATOM      9  C08 8GI A1102     194.892 203.771 120.127  0.00  0.00    +0.000 C 
+ATOM     10  C09 8GI A1102     196.356 203.771 120.513  0.00  0.00    +0.000 C 
+ATOM     11  C10 8GI A1102     197.098 204.112 119.244  0.00  0.00    +0.000 C 
+ATOM     12  C11 8GI A1102     196.162 203.713 118.116  0.00  0.00    +0.000 A 
+ATOM     13  C12 8GI A1102     196.398 203.552 116.747  0.00  0.00    +0.000 A 
+ATOM     14  C13 8GI A1102     195.399 203.161 115.866  0.00  0.00    +0.000 A 
+ATOM     15  C14 8GI A1102     194.110 202.953 116.359  0.00  0.00    +0.000 A 
+ATOM     16  C15 8GI A1102     193.215 202.562 115.181  0.00  0.00    +0.000 C 
+ATOM     17  C16 8GI A1102     194.106 202.139 114.073  0.00  0.00    +0.000 C 
+ATOM     18  C17 8GI A1102     195.383 202.900 114.333  0.00  0.00    +0.000 C 
+ENDBRANCH   3   7
+BRANCH   1  20
+ATOM     19  O01 8GI A1102     188.357 205.250 119.648  0.00  0.00    +0.000 OA
+ATOM     20  S02 8GI A1102     189.803 205.349 119.785  0.00  0.00    +0.000 S 
+ATOM     21  O28 8GI A1102     190.103 206.533 118.994  0.00  0.00    +0.000 OA
+BRANCH  20  22
+ATOM     22  C19 8GI A1102     190.355 205.561 121.481  0.00  0.00    +0.000 A 
+ATOM     23  C20 8GI A1102     191.009 206.686 121.929  0.00  0.00    +0.000 A 
+ATOM     24  C21 8GI A1102     191.279 206.483 123.263  0.00  0.00    +0.000 A 
+ATOM     25  C26 8GI A1102     190.783 205.223 123.586  0.00  0.00    +0.000 A 
+ATOM     26  O27 8GI A1102     190.232 204.689 122.487  0.00  0.00    +0.000 OA
+BRANCH  24  27
+ATOM     27  C22 8GI A1102     191.988 207.480 124.173  0.00  0.00    +0.000 C 
+ATOM     28  C23 8GI A1102     192.411 206.792 125.455  0.00  0.00    +0.000 C 
+ATOM     29  C25 8GI A1102     191.062 208.639 124.518  0.00  0.00    +0.000 C 
+BRANCH  27  30
+ATOM     30  O24 8GI A1102     193.107 207.980 123.522  0.00  0.00    +0.000 OA
+ATOM     31  H   8GI A1102     193.704 207.249 123.298  0.00  0.00    +0.000 HD
+ENDBRANCH  27  30
+ENDBRANCH  24  27
+ENDBRANCH  20  22
+ENDBRANCH   1  20
+TORSDOF 5
+REMARK  Name = /home/dll/NLRP3_2/src/receptor/mcc950_crystal.pdb
+REMARK  70 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: S02_2  and  N03_3
+REMARK    2  A    between atoms: S02_2  and  C19_19
+REMARK    3  A    between atoms: N05_5  and  C06_6
+REMARK    4  A    between atoms: C21_21  and  C22_22
+REMARK    5  A    between atoms: C22_22  and  C23_23
+REMARK    6  A    between atoms: C22_22  and  O24_24
+REMARK    7  A    between atoms: C22_22  and  C25_25
+REMARK    8  A    between atoms: S02_30  and  N03_31
+REMARK    9  A    between atoms: S02_30  and  C19_47
+REMARK   10  A    between atoms: N05_33  and  C06_34
+REMARK   11  A    between atoms: C21_49  and  C22_50
+REMARK   12  A    between atoms: C22_50  and  C23_51
+REMARK   13  A    between atoms: C22_50  and  O24_52
+REMARK   14  A    between atoms: C22_50  and  C25_53
+REMARK   15  A    between atoms: S02_58  and  N03_59
+REMARK   16  A    between atoms: S02_58  and  C19_75
+REMARK   17  A    between atoms: N05_61  and  C06_62
+REMARK   18  A    between atoms: C21_77  and  C22_78
+REMARK   19  A    between atoms: C22_78  and  C23_79
+REMARK   20  A    between atoms: C22_78  and  O24_80
+REMARK   21  A    between atoms: C22_78  and  C25_81
+REMARK   22  A    between atoms: S02_86  and  N03_87
+REMARK   23  A    between atoms: S02_86  and  C19_103
+REMARK   24  A    between atoms: N05_89  and  C06_90
+REMARK   25  A    between atoms: C21_105  and  C22_106
+REMARK   26  A    between atoms: C22_106  and  C23_107
+REMARK   27  A    between atoms: C22_106  and  O24_108
+REMARK   28  A    between atoms: C22_106  and  C25_109
+REMARK   29  A    between atoms: S02_114  and  N03_115
+REMARK   30  A    between atoms: S02_114  and  C19_131
+REMARK   31  A    between atoms: N05_117  and  C06_118
+REMARK   32  A    between atoms: C21_133  and  C22_134
+REMARK   33  A    between atoms: C22_134  and  C23_135
+REMARK   34  A    between atoms: C22_134  and  O24_136
+REMARK   35  A    between atoms: C22_134  and  C25_137
+REMARK   36  A    between atoms: S02_142  and  N03_143
+REMARK   37  A    between atoms: S02_142  and  C19_159
+REMARK   38  A    between atoms: N05_145  and  C06_146
+REMARK   39  A    between atoms: C21_161  and  C22_162
+REMARK   40  A    between atoms: C22_162  and  C23_163
+REMARK   41  A    between atoms: C22_162  and  O24_164
+REMARK   42  A    between atoms: C22_162  and  C25_165
+REMARK   43  A    between atoms: S02_170  and  N03_171
+REMARK   44  A    between atoms: S02_170  and  C19_187
+REMARK   45  A    between atoms: N05_173  and  C06_174
+REMARK   46  A    between atoms: C21_189  and  C22_190
+REMARK   47  A    between atoms: C22_190  and  C23_191
+REMARK   48  A    between atoms: C22_190  and  O24_192
+REMARK   49  A    between atoms: C22_190  and  C25_193
+REMARK   50  A    between atoms: S02_198  and  N03_199
+REMARK   51  A    between atoms: S02_198  and  C19_215
+REMARK   52  A    between atoms: N05_201  and  C06_202
+REMARK   53  A    between atoms: C21_217  and  C22_218
+REMARK   54  A    between atoms: C22_218  and  C23_219
+REMARK   55  A    between atoms: C22_218  and  O24_220
+REMARK   56  A    between atoms: C22_218  and  C25_221
+REMARK   57  A    between atoms: S02_226  and  N03_227
+REMARK   58  A    between atoms: S02_226  and  C19_243
+REMARK   59  A    between atoms: N05_229  and  C06_230
+REMARK   60  A    between atoms: C21_245  and  C22_246
+REMARK   61  A    between atoms: C22_246  and  C23_247
+REMARK   62  A    between atoms: C22_246  and  O24_248
+REMARK   63  A    between atoms: C22_246  and  C25_249
+REMARK   64  A    between atoms: S02_254  and  N03_255
+REMARK   65  A    between atoms: S02_254  and  C19_271
+REMARK   66  A    between atoms: N05_257  and  C06_258
+REMARK   67  A    between atoms: C21_273  and  C22_274
+REMARK   68  A    between atoms: C22_274  and  C23_275
+REMARK   69  A    between atoms: C22_274  and  O24_276
+REMARK   70  A    between atoms: C22_274  and  C25_277
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N03 8GI B1102     155.213 216.581 193.861  0.00  0.00    +0.000 N 
+ATOM      2  C04 8GI B1102     154.156 217.398 194.309  0.00  0.00    +0.000 C 
+ATOM      3  N05 8GI B1102     152.992 216.768 194.860  0.00  0.00    +0.000 N 
+ATOM      4  O18 8GI B1102     154.246 218.553 194.200  0.00  0.00    +0.000 OA
+ATOM      5  H   8GI B1102     155.143 215.603 193.948  0.00  0.00    +0.000 HD
+ATOM      6  H   8GI B1102     152.900 215.790 194.928  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   3   7
+ATOM      7  C06 8GI B1102     151.977 217.669 195.302  0.00  0.00    +0.000 A 
+ATOM      8  C07 8GI B1102     151.312 218.486 194.375  0.00  0.00    +0.000 A 
+ATOM      9  C08 8GI B1102     151.426 218.622 192.847  0.00  0.00    +0.000 C 
+ATOM     10  C09 8GI B1102     150.184 219.384 192.436  0.00  0.00    +0.000 C 
+ATOM     11  C10 8GI B1102     149.759 220.140 193.672  0.00  0.00    +0.000 C 
+ATOM     12  C11 8GI B1102     150.354 219.367 194.836  0.00  0.00    +0.000 A 
+ATOM     13  C12 8GI B1102     150.089 219.435 196.208  0.00  0.00    +0.000 A 
+ATOM     14  C13 8GI B1102     150.737 218.620 197.126  0.00  0.00    +0.000 A 
+ATOM     15  C14 8GI B1102     151.707 217.727 196.668  0.00  0.00    +0.000 A 
+ATOM     16  C15 8GI B1102     152.272 216.985 197.881  0.00  0.00    +0.000 C 
+ATOM     17  C16 8GI B1102     151.310 217.168 198.996  0.00  0.00    +0.000 C 
+ATOM     18  C17 8GI B1102     150.636 218.478 198.672  0.00  0.00    +0.000 C 
+ENDBRANCH   3   7
+BRANCH   1  20
+ATOM     19  O01 8GI B1102     157.745 216.398 193.354  0.00  0.00    +0.000 OA
+ATOM     20  S02 8GI B1102     156.575 217.248 193.188  0.00  0.00    +0.000 S 
+ATOM     21  O28 8GI B1102     156.967 218.451 193.906  0.00  0.00    +0.000 OA
+BRANCH  20  22
+ATOM     22  C19 8GI B1102     156.195 217.627 191.473  0.00  0.00    +0.000 A 
+ATOM     23  C20 8GI B1102     156.238 218.899 190.951  0.00  0.00    +0.000 A 
+ATOM     24  C21 8GI B1102     155.881 218.798 189.626  0.00  0.00    +0.000 A 
+ATOM     25  C26 8GI B1102     155.621 217.452 189.384  0.00  0.00    +0.000 A 
+ATOM     26  O27 8GI B1102     155.817 216.768 190.519  0.00  0.00    +0.000 OA
+BRANCH  24  27
+ATOM     27  C22 8GI B1102     155.802 219.965 188.651  0.00  0.00    +0.000 C 
+ATOM     28  C23 8GI B1102     155.056 219.540 187.401  0.00  0.00    +0.000 C 
+ATOM     29  C25 8GI B1102     157.198 220.427 188.257  0.00  0.00    +0.000 C 
+BRANCH  27  30
+ATOM     30  O24 8GI B1102     155.134 221.023 189.253  0.00  0.00    +0.000 OA
+ATOM     31  H   8GI B1102     154.242 220.739 189.508  0.00  0.00    +0.000 HD
+ENDBRANCH  27  30
+ENDBRANCH  24  27
+ENDBRANCH  20  22
+ENDBRANCH   1  20
+TORSDOF 5
+REMARK  Name = /home/dll/NLRP3_2/src/receptor/mcc950_crystal.pdb
+REMARK  70 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: S02_2  and  N03_3
+REMARK    2  A    between atoms: S02_2  and  C19_19
+REMARK    3  A    between atoms: N05_5  and  C06_6
+REMARK    4  A    between atoms: C21_21  and  C22_22
+REMARK    5  A    between atoms: C22_22  and  C23_23
+REMARK    6  A    between atoms: C22_22  and  O24_24
+REMARK    7  A    between atoms: C22_22  and  C25_25
+REMARK    8  A    between atoms: S02_30  and  N03_31
+REMARK    9  A    between atoms: S02_30  and  C19_47
+REMARK   10  A    between atoms: N05_33  and  C06_34
+REMARK   11  A    between atoms: C21_49  and  C22_50
+REMARK   12  A    between atoms: C22_50  and  C23_51
+REMARK   13  A    between atoms: C22_50  and  O24_52
+REMARK   14  A    between atoms: C22_50  and  C25_53
+REMARK   15  A    between atoms: S02_58  and  N03_59
+REMARK   16  A    between atoms: S02_58  and  C19_75
+REMARK   17  A    between atoms: N05_61  and  C06_62
+REMARK   18  A    between atoms: C21_77  and  C22_78
+REMARK   19  A    between atoms: C22_78  and  C23_79
+REMARK   20  A    between atoms: C22_78  and  O24_80
+REMARK   21  A    between atoms: C22_78  and  C25_81
+REMARK   22  A    between atoms: S02_86  and  N03_87
+REMARK   23  A    between atoms: S02_86  and  C19_103
+REMARK   24  A    between atoms: N05_89  and  C06_90
+REMARK   25  A    between atoms: C21_105  and  C22_106
+REMARK   26  A    between atoms: C22_106  and  C23_107
+REMARK   27  A    between atoms: C22_106  and  O24_108
+REMARK   28  A    between atoms: C22_106  and  C25_109
+REMARK   29  A    between atoms: S02_114  and  N03_115
+REMARK   30  A    between atoms: S02_114  and  C19_131
+REMARK   31  A    between atoms: N05_117  and  C06_118
+REMARK   32  A    between atoms: C21_133  and  C22_134
+REMARK   33  A    between atoms: C22_134  and  C23_135
+REMARK   34  A    between atoms: C22_134  and  O24_136
+REMARK   35  A    between atoms: C22_134  and  C25_137
+REMARK   36  A    between atoms: S02_142  and  N03_143
+REMARK   37  A    between atoms: S02_142  and  C19_159
+REMARK   38  A    between atoms: N05_145  and  C06_146
+REMARK   39  A    between atoms: C21_161  and  C22_162
+REMARK   40  A    between atoms: C22_162  and  C23_163
+REMARK   41  A    between atoms: C22_162  and  O24_164
+REMARK   42  A    between atoms: C22_162  and  C25_165
+REMARK   43  A    between atoms: S02_170  and  N03_171
+REMARK   44  A    between atoms: S02_170  and  C19_187
+REMARK   45  A    between atoms: N05_173  and  C06_174
+REMARK   46  A    between atoms: C21_189  and  C22_190
+REMARK   47  A    between atoms: C22_190  and  C23_191
+REMARK   48  A    between atoms: C22_190  and  O24_192
+REMARK   49  A    between atoms: C22_190  and  C25_193
+REMARK   50  A    between atoms: S02_198  and  N03_199
+REMARK   51  A    between atoms: S02_198  and  C19_215
+REMARK   52  A    between atoms: N05_201  and  C06_202
+REMARK   53  A    between atoms: C21_217  and  C22_218
+REMARK   54  A    between atoms: C22_218  and  C23_219
+REMARK   55  A    between atoms: C22_218  and  O24_220
+REMARK   56  A    between atoms: C22_218  and  C25_221
+REMARK   57  A    between atoms: S02_226  and  N03_227
+REMARK   58  A    between atoms: S02_226  and  C19_243
+REMARK   59  A    between atoms: N05_229  and  C06_230
+REMARK   60  A    between atoms: C21_245  and  C22_246
+REMARK   61  A    between atoms: C22_246  and  C23_247
+REMARK   62  A    between atoms: C22_246  and  O24_248
+REMARK   63  A    between atoms: C22_246  and  C25_249
+REMARK   64  A    between atoms: S02_254  and  N03_255
+REMARK   65  A    between atoms: S02_254  and  C19_271
+REMARK   66  A    between atoms: N05_257  and  C06_258
+REMARK   67  A    between atoms: C21_273  and  C22_274
+REMARK   68  A    between atoms: C22_274  and  C23_275
+REMARK   69  A    between atoms: C22_274  and  O24_276
+REMARK   70  A    between atoms: C22_274  and  C25_277
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N03 8GI C1102     215.652 135.532 120.715  0.00  0.00    +0.000 N 
+ATOM      2  C04 8GI C1102     216.164 134.292 120.285  0.00  0.00    +0.000 C 
+ATOM      3  N05 8GI C1102     215.245 133.304 119.801  0.00  0.00    +0.000 N 
+ATOM      4  O18 8GI C1102     217.309 134.096 120.354  0.00  0.00    +0.000 OA
+ATOM      5  H   8GI C1102     214.684 135.704 120.661  0.00  0.00    +0.000 HD
+ATOM      6  H   8GI C1102     214.273 133.455 119.767  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   3   7
+ATOM      7  C06 8GI C1102     215.849 132.084 119.372  0.00  0.00    +0.000 A 
+ATOM      8  C07 8GI C1102     216.513 131.267 120.298  0.00  0.00    +0.000 A 
+ATOM      9  C08 8GI C1102     216.734 131.391 121.816  0.00  0.00    +0.000 C 
+ATOM     10  C09 8GI C1102     217.182 130.012 122.252  0.00  0.00    +0.000 C 
+ATOM     11  C10 8GI C1102     217.760 129.375 121.011  0.00  0.00    +0.000 C 
+ATOM     12  C11 8GI C1102     217.110 130.106 119.849  0.00  0.00    +0.000 A 
+ATOM     13  C12 8GI C1102     217.056 129.791 118.488  0.00  0.00    +0.000 A 
+ATOM     14  C13 8GI C1102     216.391 130.592 117.570  0.00  0.00    +0.000 A 
+ATOM     15  C14 8GI C1102     215.784 131.767 118.016  0.00  0.00    +0.000 A 
+ATOM     16  C15 8GI C1102     215.156 132.460 116.806  0.00  0.00    +0.000 C 
+ATOM     17  C16 8GI C1102     215.051 131.449 115.724  0.00  0.00    +0.000 C 
+ATOM     18  C17 8GI C1102     216.166 130.481 116.035  0.00  0.00    +0.000 C 
+ENDBRANCH   3   7
+BRANCH   1  20
+ATOM     19  O01 8GI C1102     216.120 138.045 121.126  0.00  0.00    +0.000 OA
+ATOM     20  S02 8GI C1102     216.661 136.706 121.312  0.00  0.00    +0.000 S 
+ATOM     21  O28 8GI C1102     217.894 136.765 120.542  0.00  0.00    +0.000 OA
+BRANCH  20  22
+ATOM     22  C19 8GI C1102     217.003 136.298 123.028  0.00  0.00    +0.000 A 
+ATOM     23  C20 8GI C1102     218.266 136.040 123.508  0.00  0.00    +0.000 A 
+ATOM     24  C21 8GI C1102     218.133 135.760 124.849  0.00  0.00    +0.000 A 
+ATOM     25  C26 8GI C1102     216.776 135.850 125.144  0.00  0.00    +0.000 A 
+ATOM     26  O27 8GI C1102     216.117 136.174 124.023  0.00  0.00    +0.000 OA
+BRANCH  24  27
+ATOM     27  C22 8GI C1102     219.283 135.424 125.790  0.00  0.00    +0.000 C 
+ATOM     28  C23 8GI C1102     218.737 134.846 127.081  0.00  0.00    +0.000 C 
+ATOM     29  C25 8GI C1102     220.091 136.674 126.113  0.00  0.00    +0.000 C 
+BRANCH  27  30
+ATOM     30  O24 8GI C1102     220.118 134.497 125.182  0.00  0.00    +0.000 OA
+ATOM     31  H   8GI C1102     219.613 133.696 124.972  0.00  0.00    +0.000 HD
+ENDBRANCH  27  30
+ENDBRANCH  24  27
+ENDBRANCH  20  22
+ENDBRANCH   1  20
+TORSDOF 5
+REMARK  Name = /home/dll/NLRP3_2/src/receptor/mcc950_crystal.pdb
+REMARK  70 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: S02_2  and  N03_3
+REMARK    2  A    between atoms: S02_2  and  C19_19
+REMARK    3  A    between atoms: N05_5  and  C06_6
+REMARK    4  A    between atoms: C21_21  and  C22_22
+REMARK    5  A    between atoms: C22_22  and  C23_23
+REMARK    6  A    between atoms: C22_22  and  O24_24
+REMARK    7  A    between atoms: C22_22  and  C25_25
+REMARK    8  A    between atoms: S02_30  and  N03_31
+REMARK    9  A    between atoms: S02_30  and  C19_47
+REMARK   10  A    between atoms: N05_33  and  C06_34
+REMARK   11  A    between atoms: C21_49  and  C22_50
+REMARK   12  A    between atoms: C22_50  and  C23_51
+REMARK   13  A    between atoms: C22_50  and  O24_52
+REMARK   14  A    between atoms: C22_50  and  C25_53
+REMARK   15  A    between atoms: S02_58  and  N03_59
+REMARK   16  A    between atoms: S02_58  and  C19_75
+REMARK   17  A    between atoms: N05_61  and  C06_62
+REMARK   18  A    between atoms: C21_77  and  C22_78
+REMARK   19  A    between atoms: C22_78  and  C23_79
+REMARK   20  A    between atoms: C22_78  and  O24_80
+REMARK   21  A    between atoms: C22_78  and  C25_81
+REMARK   22  A    between atoms: S02_86  and  N03_87
+REMARK   23  A    between atoms: S02_86  and  C19_103
+REMARK   24  A    between atoms: N05_89  and  C06_90
+REMARK   25  A    between atoms: C21_105  and  C22_106
+REMARK   26  A    between atoms: C22_106  and  C23_107
+REMARK   27  A    between atoms: C22_106  and  O24_108
+REMARK   28  A    between atoms: C22_106  and  C25_109
+REMARK   29  A    between atoms: S02_114  and  N03_115
+REMARK   30  A    between atoms: S02_114  and  C19_131
+REMARK   31  A    between atoms: N05_117  and  C06_118
+REMARK   32  A    between atoms: C21_133  and  C22_134
+REMARK   33  A    between atoms: C22_134  and  C23_135
+REMARK   34  A    between atoms: C22_134  and  O24_136
+REMARK   35  A    between atoms: C22_134  and  C25_137
+REMARK   36  A    between atoms: S02_142  and  N03_143
+REMARK   37  A    between atoms: S02_142  and  C19_159
+REMARK   38  A    between atoms: N05_145  and  C06_146
+REMARK   39  A    between atoms: C21_161  and  C22_162
+REMARK   40  A    between atoms: C22_162  and  C23_163
+REMARK   41  A    between atoms: C22_162  and  O24_164
+REMARK   42  A    between atoms: C22_162  and  C25_165
+REMARK   43  A    between atoms: S02_170  and  N03_171
+REMARK   44  A    between atoms: S02_170  and  C19_187
+REMARK   45  A    between atoms: N05_173  and  C06_174
+REMARK   46  A    between atoms: C21_189  and  C22_190
+REMARK   47  A    between atoms: C22_190  and  C23_191
+REMARK   48  A    between atoms: C22_190  and  O24_192
+REMARK   49  A    between atoms: C22_190  and  C25_193
+REMARK   50  A    between atoms: S02_198  and  N03_199
+REMARK   51  A    between atoms: S02_198  and  C19_215
+REMARK   52  A    between atoms: N05_201  and  C06_202
+REMARK   53  A    between atoms: C21_217  and  C22_218
+REMARK   54  A    between atoms: C22_218  and  C23_219
+REMARK   55  A    between atoms: C22_218  and  O24_220
+REMARK   56  A    between atoms: C22_218  and  C25_221
+REMARK   57  A    between atoms: S02_226  and  N03_227
+REMARK   58  A    between atoms: S02_226  and  C19_243
+REMARK   59  A    between atoms: N05_229  and  C06_230
+REMARK   60  A    between atoms: C21_245  and  C22_246
+REMARK   61  A    between atoms: C22_246  and  C23_247
+REMARK   62  A    between atoms: C22_246  and  O24_248
+REMARK   63  A    between atoms: C22_246  and  C25_249
+REMARK   64  A    between atoms: S02_254  and  N03_255
+REMARK   65  A    between atoms: S02_254  and  C19_271
+REMARK   66  A    between atoms: N05_257  and  C06_258
+REMARK   67  A    between atoms: C21_273  and  C22_274
+REMARK   68  A    between atoms: C22_274  and  C23_275
+REMARK   69  A    between atoms: C22_274  and  O24_276
+REMARK   70  A    between atoms: C22_274  and  C25_277
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N03 8GI D1102     215.373 175.262 194.269  0.00  0.00    +0.000 N 
+ATOM      2  C04 8GI D1102     215.815 176.533 194.685  0.00  0.00    +0.000 C 
+ATOM      3  N05 8GI D1102     214.847 177.461 195.194  0.00  0.00    +0.000 N 
+ATOM      4  O18 8GI D1102     216.943 176.803 194.585  0.00  0.00    +0.000 OA
+ATOM      5  H   8GI D1102     214.420 175.028 194.350  0.00  0.00    +0.000 HD
+ATOM      6  H   8GI D1102     213.888 177.248 195.254  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   3   7
+ATOM      7  C06 8GI D1102     215.383 178.718 195.607  0.00  0.00    +0.000 A 
+ATOM      8  C07 8GI D1102     215.967 179.575 194.663  0.00  0.00    +0.000 A 
+ATOM      9  C08 8GI D1102     216.155 179.463 193.140  0.00  0.00    +0.000 C 
+ATOM     10  C09 8GI D1102     216.501 180.867 192.692  0.00  0.00    +0.000 C 
+ATOM     11  C10 8GI D1102     217.070 181.542 193.916  0.00  0.00    +0.000 C 
+ATOM     12  C11 8GI D1102     216.501 180.773 195.095  0.00  0.00    +0.000 A 
+ATOM     13  C12 8GI D1102     216.464 181.086 196.458  0.00  0.00    +0.000 A 
+ATOM     14  C13 8GI D1102     215.877 180.246 197.394  0.00  0.00    +0.000 A 
+ATOM     15  C14 8GI D1102     215.335 179.033 196.964  0.00  0.00    +0.000 A 
+ATOM     16  C15 8GI D1102     214.786 178.303 198.191  0.00  0.00    +0.000 C 
+ATOM     17  C16 8GI D1102     214.646 179.307 199.275  0.00  0.00    +0.000 C 
+ATOM     18  C17 8GI D1102     215.687 180.344 198.934  0.00  0.00    +0.000 C 
+ENDBRANCH   3   7
+BRANCH   1  20
+ATOM     19  O01 8GI D1102     215.990 172.784 193.846  0.00  0.00    +0.000 OA
+ATOM     20  S02 8GI D1102     216.438 174.155 193.645  0.00  0.00    +0.000 S 
+ATOM     21  O28 8GI D1102     217.693 174.177 194.381  0.00  0.00    +0.000 OA
+BRANCH  20  22
+ATOM     22  C19 8GI D1102     216.706 174.582 191.920  0.00  0.00    +0.000 A 
+ATOM     23  C20 8GI D1102     217.937 174.919 191.406  0.00  0.00    +0.000 A 
+ATOM     24  C21 8GI D1102     217.749 175.188 190.069  0.00  0.00    +0.000 A 
+ATOM     25  C26 8GI D1102     216.393 175.010 189.812  0.00  0.00    +0.000 A 
+ATOM     26  O27 8GI D1102     215.787 174.646 190.950  0.00  0.00    +0.000 OA
+BRANCH  24  27
+ATOM     27  C22 8GI D1102     218.849 175.596 189.097  0.00  0.00    +0.000 C 
+ATOM     28  C23 8GI D1102     218.232 176.135 187.822  0.00  0.00    +0.000 C 
+ATOM     29  C25 8GI D1102     219.727 174.400 188.752  0.00  0.00    +0.000 C 
+BRANCH  27  30
+ATOM     30  O24 8GI D1102     219.639 176.576 189.682  0.00  0.00    +0.000 OA
+ATOM     31  H   8GI D1102     219.089 177.343 189.906  0.00  0.00    +0.000 HD
+ENDBRANCH  27  30
+ENDBRANCH  24  27
+ENDBRANCH  20  22
+ENDBRANCH   1  20
+TORSDOF 5
+REMARK  Name = /home/dll/NLRP3_2/src/receptor/mcc950_crystal.pdb
+REMARK  70 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: S02_2  and  N03_3
+REMARK    2  A    between atoms: S02_2  and  C19_19
+REMARK    3  A    between atoms: N05_5  and  C06_6
+REMARK    4  A    between atoms: C21_21  and  C22_22
+REMARK    5  A    between atoms: C22_22  and  C23_23
+REMARK    6  A    between atoms: C22_22  and  O24_24
+REMARK    7  A    between atoms: C22_22  and  C25_25
+REMARK    8  A    between atoms: S02_30  and  N03_31
+REMARK    9  A    between atoms: S02_30  and  C19_47
+REMARK   10  A    between atoms: N05_33  and  C06_34
+REMARK   11  A    between atoms: C21_49  and  C22_50
+REMARK   12  A    between atoms: C22_50  and  C23_51
+REMARK   13  A    between atoms: C22_50  and  O24_52
+REMARK   14  A    between atoms: C22_50  and  C25_53
+REMARK   15  A    between atoms: S02_58  and  N03_59
+REMARK   16  A    between atoms: S02_58  and  C19_75
+REMARK   17  A    between atoms: N05_61  and  C06_62
+REMARK   18  A    between atoms: C21_77  and  C22_78
+REMARK   19  A    between atoms: C22_78  and  C23_79
+REMARK   20  A    between atoms: C22_78  and  O24_80
+REMARK   21  A    between atoms: C22_78  and  C25_81
+REMARK   22  A    between atoms: S02_86  and  N03_87
+REMARK   23  A    between atoms: S02_86  and  C19_103
+REMARK   24  A    between atoms: N05_89  and  C06_90
+REMARK   25  A    between atoms: C21_105  and  C22_106
+REMARK   26  A    between atoms: C22_106  and  C23_107
+REMARK   27  A    between atoms: C22_106  and  O24_108
+REMARK   28  A    between atoms: C22_106  and  C25_109
+REMARK   29  A    between atoms: S02_114  and  N03_115
+REMARK   30  A    between atoms: S02_114  and  C19_131
+REMARK   31  A    between atoms: N05_117  and  C06_118
+REMARK   32  A    between atoms: C21_133  and  C22_134
+REMARK   33  A    between atoms: C22_134  and  C23_135
+REMARK   34  A    between atoms: C22_134  and  O24_136
+REMARK   35  A    between atoms: C22_134  and  C25_137
+REMARK   36  A    between atoms: S02_142  and  N03_143
+REMARK   37  A    between atoms: S02_142  and  C19_159
+REMARK   38  A    between atoms: N05_145  and  C06_146
+REMARK   39  A    between atoms: C21_161  and  C22_162
+REMARK   40  A    between atoms: C22_162  and  C23_163
+REMARK   41  A    between atoms: C22_162  and  O24_164
+REMARK   42  A    between atoms: C22_162  and  C25_165
+REMARK   43  A    between atoms: S02_170  and  N03_171
+REMARK   44  A    between atoms: S02_170  and  C19_187
+REMARK   45  A    between atoms: N05_173  and  C06_174
+REMARK   46  A    between atoms: C21_189  and  C22_190
+REMARK   47  A    between atoms: C22_190  and  C23_191
+REMARK   48  A    between atoms: C22_190  and  O24_192
+REMARK   49  A    between atoms: C22_190  and  C25_193
+REMARK   50  A    between atoms: S02_198  and  N03_199
+REMARK   51  A    between atoms: S02_198  and  C19_215
+REMARK   52  A    between atoms: N05_201  and  C06_202
+REMARK   53  A    between atoms: C21_217  and  C22_218
+REMARK   54  A    between atoms: C22_218  and  C23_219
+REMARK   55  A    between atoms: C22_218  and  O24_220
+REMARK   56  A    between atoms: C22_218  and  C25_221
+REMARK   57  A    between atoms: S02_226  and  N03_227
+REMARK   58  A    between atoms: S02_226  and  C19_243
+REMARK   59  A    between atoms: N05_229  and  C06_230
+REMARK   60  A    between atoms: C21_245  and  C22_246
+REMARK   61  A    between atoms: C22_246  and  C23_247
+REMARK   62  A    between atoms: C22_246  and  O24_248
+REMARK   63  A    between atoms: C22_246  and  C25_249
+REMARK   64  A    between atoms: S02_254  and  N03_255
+REMARK   65  A    between atoms: S02_254  and  C19_271
+REMARK   66  A    between atoms: N05_257  and  C06_258
+REMARK   67  A    between atoms: C21_273  and  C22_274
+REMARK   68  A    between atoms: C22_274  and  C23_275
+REMARK   69  A    between atoms: C22_274  and  O24_276
+REMARK   70  A    between atoms: C22_274  and  C25_277
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N03 8GI E1102     158.254  90.552 122.608  0.00  0.00    +0.000 N 
+ATOM      2  C04 8GI E1102     157.242  89.667 122.187  0.00  0.00    +0.000 C 
+ATOM      3  N05 8GI E1102     156.026  90.220 121.664  0.00  0.00    +0.000 N 
+ATOM      4  O18 8GI E1102     157.409  88.521 122.295  0.00  0.00    +0.000 OA
+ATOM      5  H   8GI E1102     158.118  91.523 122.521  0.00  0.00    +0.000 HD
+ATOM      6  H   8GI E1102     155.869  91.190 121.597  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   3   7
+ATOM      7  C06 8GI E1102     155.061  89.253 121.248  0.00  0.00    +0.000 A 
+ATOM      8  C07 8GI E1102     154.473  88.398 122.191  0.00  0.00    +0.000 A 
+ATOM      9  C08 8GI E1102     154.633  88.274 123.716  0.00  0.00    +0.000 C 
+ATOM     10  C09 8GI E1102     153.453  87.434 124.158  0.00  0.00    +0.000 C 
+ATOM     11  C10 8GI E1102     153.048  86.649 122.934  0.00  0.00    +0.000 C 
+ATOM     12  C11 8GI E1102     153.563  87.456 121.755  0.00  0.00    +0.000 A 
+ATOM     13  C12 8GI E1102     153.271  87.367 120.390  0.00  0.00    +0.000 A 
+ATOM     14  C13 8GI E1102     153.842  88.219 119.455  0.00  0.00    +0.000 A 
+ATOM     15  C14 8GI E1102     154.763  89.174 119.888  0.00  0.00    +0.000 A 
+ATOM     16  C15 8GI E1102     155.249  89.948 118.661  0.00  0.00    +0.000 C 
+ATOM     17  C16 8GI E1102     154.275  89.700 117.570  0.00  0.00    +0.000 C 
+ATOM     18  C17 8GI E1102     153.694  88.350 117.912  0.00  0.00    +0.000 C 
+ENDBRANCH   3   7
+BRANCH   1  20
+ATOM     19  O01 8GI E1102     160.780  90.900 123.053  0.00  0.00    +0.000 OA
+ATOM     20  S02 8GI E1102     159.672  89.977 123.249  0.00  0.00    +0.000 S 
+ATOM     21  O28 8GI E1102     160.124  88.799 122.523  0.00  0.00    +0.000 OA
+BRANCH  20  22
+ATOM     22  C19 8GI E1102     159.359  89.579 124.973  0.00  0.00    +0.000 A 
+ATOM     23  C20 8GI E1102     159.497  88.314 125.495  0.00  0.00    +0.000 A 
+ATOM     24  C21 8GI E1102     159.166  88.395 126.828  0.00  0.00    +0.000 A 
+ATOM     25  C26 8GI E1102     158.825  89.722 127.075  0.00  0.00    +0.000 A 
+ATOM     26  O27 8GI E1102     158.950  90.413 125.934  0.00  0.00    +0.000 OA
+BRANCH  24  27
+ATOM     27  C22 8GI E1102     159.186  87.228 127.807  0.00  0.00    +0.000 C 
+ATOM     28  C23 8GI E1102     158.445  87.607 129.073  0.00  0.00    +0.000 C 
+ATOM     29  C25 8GI E1102     160.619  86.858 128.167  0.00  0.00    +0.000 C 
+BRANCH  27  30
+ATOM     30  O24 8GI E1102     158.574  86.127 127.222  0.00  0.00    +0.000 OA
+ATOM     31  H   8GI E1102     157.660  86.351 126.988  0.00  0.00    +0.000 HD
+ENDBRANCH  27  30
+ENDBRANCH  24  27
+ENDBRANCH  20  22
+ENDBRANCH   1  20
+TORSDOF 5
+REMARK  Name = /home/dll/NLRP3_2/src/receptor/mcc950_crystal.pdb
+REMARK  70 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: S02_2  and  N03_3
+REMARK    2  A    between atoms: S02_2  and  C19_19
+REMARK    3  A    between atoms: N05_5  and  C06_6
+REMARK    4  A    between atoms: C21_21  and  C22_22
+REMARK    5  A    between atoms: C22_22  and  C23_23
+REMARK    6  A    between atoms: C22_22  and  O24_24
+REMARK    7  A    between atoms: C22_22  and  C25_25
+REMARK    8  A    between atoms: S02_30  and  N03_31
+REMARK    9  A    between atoms: S02_30  and  C19_47
+REMARK   10  A    between atoms: N05_33  and  C06_34
+REMARK   11  A    between atoms: C21_49  and  C22_50
+REMARK   12  A    between atoms: C22_50  and  C23_51
+REMARK   13  A    between atoms: C22_50  and  O24_52
+REMARK   14  A    between atoms: C22_50  and  C25_53
+REMARK   15  A    between atoms: S02_58  and  N03_59
+REMARK   16  A    between atoms: S02_58  and  C19_75
+REMARK   17  A    between atoms: N05_61  and  C06_62
+REMARK   18  A    between atoms: C21_77  and  C22_78
+REMARK   19  A    between atoms: C22_78  and  C23_79
+REMARK   20  A    between atoms: C22_78  and  O24_80
+REMARK   21  A    between atoms: C22_78  and  C25_81
+REMARK   22  A    between atoms: S02_86  and  N03_87
+REMARK   23  A    between atoms: S02_86  and  C19_103
+REMARK   24  A    between atoms: N05_89  and  C06_90
+REMARK   25  A    between atoms: C21_105  and  C22_106
+REMARK   26  A    between atoms: C22_106  and  C23_107
+REMARK   27  A    between atoms: C22_106  and  O24_108
+REMARK   28  A    between atoms: C22_106  and  C25_109
+REMARK   29  A    between atoms: S02_114  and  N03_115
+REMARK   30  A    between atoms: S02_114  and  C19_131
+REMARK   31  A    between atoms: N05_117  and  C06_118
+REMARK   32  A    between atoms: C21_133  and  C22_134
+REMARK   33  A    between atoms: C22_134  and  C23_135
+REMARK   34  A    between atoms: C22_134  and  O24_136
+REMARK   35  A    between atoms: C22_134  and  C25_137
+REMARK   36  A    between atoms: S02_142  and  N03_143
+REMARK   37  A    between atoms: S02_142  and  C19_159
+REMARK   38  A    between atoms: N05_145  and  C06_146
+REMARK   39  A    between atoms: C21_161  and  C22_162
+REMARK   40  A    between atoms: C22_162  and  C23_163
+REMARK   41  A    between atoms: C22_162  and  O24_164
+REMARK   42  A    between atoms: C22_162  and  C25_165
+REMARK   43  A    between atoms: S02_170  and  N03_171
+REMARK   44  A    between atoms: S02_170  and  C19_187
+REMARK   45  A    between atoms: N05_173  and  C06_174
+REMARK   46  A    between atoms: C21_189  and  C22_190
+REMARK   47  A    between atoms: C22_190  and  C23_191
+REMARK   48  A    between atoms: C22_190  and  O24_192
+REMARK   49  A    between atoms: C22_190  and  C25_193
+REMARK   50  A    between atoms: S02_198  and  N03_199
+REMARK   51  A    between atoms: S02_198  and  C19_215
+REMARK   52  A    between atoms: N05_201  and  C06_202
+REMARK   53  A    between atoms: C21_217  and  C22_218
+REMARK   54  A    between atoms: C22_218  and  C23_219
+REMARK   55  A    between atoms: C22_218  and  O24_220
+REMARK   56  A    between atoms: C22_218  and  C25_221
+REMARK   57  A    between atoms: S02_226  and  N03_227
+REMARK   58  A    between atoms: S02_226  and  C19_243
+REMARK   59  A    between atoms: N05_229  and  C06_230
+REMARK   60  A    between atoms: C21_245  and  C22_246
+REMARK   61  A    between atoms: C22_246  and  C23_247
+REMARK   62  A    between atoms: C22_246  and  O24_248
+REMARK   63  A    between atoms: C22_246  and  C25_249
+REMARK   64  A    between atoms: S02_254  and  N03_255
+REMARK   65  A    between atoms: S02_254  and  C19_271
+REMARK   66  A    between atoms: N05_257  and  C06_258
+REMARK   67  A    between atoms: C21_273  and  C22_274
+REMARK   68  A    between atoms: C22_274  and  C23_275
+REMARK   69  A    between atoms: C22_274  and  O24_276
+REMARK   70  A    between atoms: C22_274  and  C25_277
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N03 8GI F1102     194.642 105.330 196.405  0.00  0.00    +0.000 N 
+ATOM      2  C04 8GI F1102     195.980 105.312 196.846  0.00  0.00    +0.000 C 
+ATOM      3  N05 8GI F1102     196.556 106.532 197.329  0.00  0.00    +0.000 N 
+ATOM      4  O18 8GI F1102     196.584 104.319 196.786  0.00  0.00    +0.000 OA
+ATOM      5  H   8GI F1102     194.126 106.167 196.452  0.00  0.00    +0.000 HD
+ATOM      6  H   8GI F1102     196.057 107.380 197.355  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   3   7
+ATOM      7  C06 8GI F1102     197.910 106.421 197.770  0.00  0.00    +0.000 A 
+ATOM      8  C07 8GI F1102     198.921 106.100 196.853  0.00  0.00    +0.000 A 
+ATOM      9  C08 8GI F1102     198.900 105.842 195.336  0.00  0.00    +0.000 C 
+ATOM     10  C09 8GI F1102     200.350 105.931 194.911  0.00  0.00    +0.000 C 
+ATOM     11  C10 8GI F1102     201.145 105.633 196.160  0.00  0.00    +0.000 C 
+ATOM     12  C11 8GI F1102     200.217 105.973 197.313  0.00  0.00    +0.000 A 
+ATOM     13  C12 8GI F1102     200.480 106.145 198.676  0.00  0.00    +0.000 A 
+ATOM     14  C13 8GI F1102     199.483 106.474 199.585  0.00  0.00    +0.000 A 
+ATOM     15  C14 8GI F1102     198.171 106.604 199.127  0.00  0.00    +0.000 A 
+ATOM     16  C15 8GI F1102     197.285 106.938 200.329  0.00  0.00    +0.000 C 
+ATOM     17  C16 8GI F1102     198.178 107.413 201.415  0.00  0.00    +0.000 C 
+ATOM     18  C17 8GI F1102     199.491 106.730 201.118  0.00  0.00    +0.000 C 
+ENDBRANCH   3   7
+BRANCH   1  20
+ATOM     19  O01 8GI F1102     192.481 103.969 195.983  0.00  0.00    +0.000 OA
+ATOM     20  S02 8GI F1102     193.926 103.958 195.808  0.00  0.00    +0.000 S 
+ATOM     21  O28 8GI F1102     194.319 102.793 196.586  0.00  0.00    +0.000 OA
+BRANCH  20  22
+ATOM     22  C19 8GI F1102     194.445 103.783 194.097  0.00  0.00    +0.000 A 
+ATOM     23  C20 8GI F1102     195.153 102.700 193.628  0.00  0.00    +0.000 A 
+ATOM     24  C21 8GI F1102     195.375 102.921 192.288  0.00  0.00    +0.000 A 
+ATOM     25  C26 8GI F1102     194.795 104.149 191.983  0.00  0.00    +0.000 A 
+ATOM     26  O27 8GI F1102     194.242 104.647 193.097  0.00  0.00    +0.000 OA
+BRANCH  24  27
+ATOM     27  C22 8GI F1102     196.118 101.971 191.357  0.00  0.00    +0.000 C 
+ATOM     28  C23 8GI F1102     196.465 102.685 190.065  0.00  0.00    +0.000 C 
+ATOM     29  C25 8GI F1102     195.255 100.758 191.032  0.00  0.00    +0.000 C 
+BRANCH  27  30
+ATOM     30  O24 8GI F1102     197.283 101.538 191.976  0.00  0.00    +0.000 OA
+ATOM     31  H   8GI F1102     197.840 102.303 192.187  0.00  0.00    +0.000 HD
+ENDBRANCH  27  30
+ENDBRANCH  24  27
+ENDBRANCH  20  22
+ENDBRANCH   1  20
+TORSDOF 5
+REMARK  Name = /home/dll/NLRP3_2/src/receptor/mcc950_crystal.pdb
+REMARK  70 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: S02_2  and  N03_3
+REMARK    2  A    between atoms: S02_2  and  C19_19
+REMARK    3  A    between atoms: N05_5  and  C06_6
+REMARK    4  A    between atoms: C21_21  and  C22_22
+REMARK    5  A    between atoms: C22_22  and  C23_23
+REMARK    6  A    between atoms: C22_22  and  O24_24
+REMARK    7  A    between atoms: C22_22  and  C25_25
+REMARK    8  A    between atoms: S02_30  and  N03_31
+REMARK    9  A    between atoms: S02_30  and  C19_47
+REMARK   10  A    between atoms: N05_33  and  C06_34
+REMARK   11  A    between atoms: C21_49  and  C22_50
+REMARK   12  A    between atoms: C22_50  and  C23_51
+REMARK   13  A    between atoms: C22_50  and  O24_52
+REMARK   14  A    between atoms: C22_50  and  C25_53
+REMARK   15  A    between atoms: S02_58  and  N03_59
+REMARK   16  A    between atoms: S02_58  and  C19_75
+REMARK   17  A    between atoms: N05_61  and  C06_62
+REMARK   18  A    between atoms: C21_77  and  C22_78
+REMARK   19  A    between atoms: C22_78  and  C23_79
+REMARK   20  A    between atoms: C22_78  and  O24_80
+REMARK   21  A    between atoms: C22_78  and  C25_81
+REMARK   22  A    between atoms: S02_86  and  N03_87
+REMARK   23  A    between atoms: S02_86  and  C19_103
+REMARK   24  A    between atoms: N05_89  and  C06_90
+REMARK   25  A    between atoms: C21_105  and  C22_106
+REMARK   26  A    between atoms: C22_106  and  C23_107
+REMARK   27  A    between atoms: C22_106  and  O24_108
+REMARK   28  A    between atoms: C22_106  and  C25_109
+REMARK   29  A    between atoms: S02_114  and  N03_115
+REMARK   30  A    between atoms: S02_114  and  C19_131
+REMARK   31  A    between atoms: N05_117  and  C06_118
+REMARK   32  A    between atoms: C21_133  and  C22_134
+REMARK   33  A    between atoms: C22_134  and  C23_135
+REMARK   34  A    between atoms: C22_134  and  O24_136
+REMARK   35  A    between atoms: C22_134  and  C25_137
+REMARK   36  A    between atoms: S02_142  and  N03_143
+REMARK   37  A    between atoms: S02_142  and  C19_159
+REMARK   38  A    between atoms: N05_145  and  C06_146
+REMARK   39  A    between atoms: C21_161  and  C22_162
+REMARK   40  A    between atoms: C22_162  and  C23_163
+REMARK   41  A    between atoms: C22_162  and  O24_164
+REMARK   42  A    between atoms: C22_162  and  C25_165
+REMARK   43  A    between atoms: S02_170  and  N03_171
+REMARK   44  A    between atoms: S02_170  and  C19_187
+REMARK   45  A    between atoms: N05_173  and  C06_174
+REMARK   46  A    between atoms: C21_189  and  C22_190
+REMARK   47  A    between atoms: C22_190  and  C23_191
+REMARK   48  A    between atoms: C22_190  and  O24_192
+REMARK   49  A    between atoms: C22_190  and  C25_193
+REMARK   50  A    between atoms: S02_198  and  N03_199
+REMARK   51  A    between atoms: S02_198  and  C19_215
+REMARK   52  A    between atoms: N05_201  and  C06_202
+REMARK   53  A    between atoms: C21_217  and  C22_218
+REMARK   54  A    between atoms: C22_218  and  C23_219
+REMARK   55  A    between atoms: C22_218  and  O24_220
+REMARK   56  A    between atoms: C22_218  and  C25_221
+REMARK   57  A    between atoms: S02_226  and  N03_227
+REMARK   58  A    between atoms: S02_226  and  C19_243
+REMARK   59  A    between atoms: N05_229  and  C06_230
+REMARK   60  A    between atoms: C21_245  and  C22_246
+REMARK   61  A    between atoms: C22_246  and  C23_247
+REMARK   62  A    between atoms: C22_246  and  O24_248
+REMARK   63  A    between atoms: C22_246  and  C25_249
+REMARK   64  A    between atoms: S02_254  and  N03_255
+REMARK   65  A    between atoms: S02_254  and  C19_271
+REMARK   66  A    between atoms: N05_257  and  C06_258
+REMARK   67  A    between atoms: C21_273  and  C22_274
+REMARK   68  A    between atoms: C22_274  and  C23_275
+REMARK   69  A    between atoms: C22_274  and  O24_276
+REMARK   70  A    between atoms: C22_274  and  C25_277
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N03 8GI G1102      97.699 131.232 122.216  0.00  0.00    +0.000 N 
+ATOM      2  C04 8GI G1102      96.552 131.910 121.756  0.00  0.00    +0.000 C 
+ATOM      3  N05 8GI G1102      96.711 133.221 121.197  0.00  0.00    +0.000 N 
+ATOM      4  O18 8GI G1102      95.511 131.400 121.861  0.00  0.00    +0.000 OA
+ATOM      5  H   8GI G1102      98.583 131.658 122.131  0.00  0.00    +0.000 HD
+ATOM      6  H   8GI G1102      97.586 133.668 121.132  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   3   7
+ATOM      7  C06 8GI G1102      95.502 133.828 120.742  0.00  0.00    +0.000 A 
+ATOM      8  C07 8GI G1102      94.491 134.150 121.660  0.00  0.00    +0.000 A 
+ATOM      9  C08 8GI G1102      94.396 134.004 123.188  0.00  0.00    +0.000 C 
+ATOM     10  C09 8GI G1102      93.227 134.880 123.585  0.00  0.00    +0.000 C 
+ATOM     11  C10 8GI G1102      92.375 134.986 122.343  0.00  0.00    +0.000 C 
+ATOM     12  C11 8GI G1102      93.322 134.712 121.187  0.00  0.00    +0.000 A 
+ATOM     13  C12 8GI G1102      93.170 134.923 119.813  0.00  0.00    +0.000 A 
+ATOM     14  C13 8GI G1102      94.173 134.615 118.903  0.00  0.00    +0.000 A 
+ATOM     15  C14 8GI G1102      95.358 134.047 119.373  0.00  0.00    +0.000 A 
+ATOM     16  C15 8GI G1102      96.264 133.788 118.169  0.00  0.00    +0.000 C 
+ATOM     17  C16 8GI G1102      95.746 134.607 117.044  0.00  0.00    +0.000 C 
+ATOM     18  C17 8GI G1102      94.278 134.751 117.358  0.00  0.00    +0.000 C 
+ENDBRANCH   3   7
+BRANCH   1  20
+ATOM     19  O01 8GI G1102      98.801 128.951 122.746  0.00  0.00    +0.000 OA
+ATOM     20  S02 8GI G1102      97.578 129.726 122.899  0.00  0.00    +0.000 S 
+ATOM     21  O28 8GI G1102      96.609 128.912 122.180  0.00  0.00    +0.000 OA
+BRANCH  20  22
+ATOM     22  C19 8GI G1102      97.074 129.950 124.609  0.00  0.00    +0.000 A 
+ATOM     23  C20 8GI G1102      95.904 129.444 125.126  0.00  0.00    +0.000 A 
+ATOM     24  C21 8GI G1102      95.857 129.822 126.448  0.00  0.00    +0.000 A 
+ATOM     25  C26 8GI G1102      97.010 130.563 126.694  0.00  0.00    +0.000 A 
+ATOM     26  O27 8GI G1102      97.725 130.625 125.562  0.00  0.00    +0.000 OA
+BRANCH  24  27
+ATOM     27  C22 8GI G1102      94.736 129.471 127.419  0.00  0.00    +0.000 C 
+ATOM     28  C23 8GI G1102      94.847 130.330 128.663  0.00  0.00    +0.000 C 
+ATOM     29  C25 8GI G1102      94.820 128.005 127.823  0.00  0.00    +0.000 C 
+BRANCH  27  30
+ATOM     30  O24 8GI G1102      93.511 129.696 126.806  0.00  0.00    +0.000 OA
+ATOM     31  H   8GI G1102      93.447 130.628 126.544  0.00  0.00    +0.000 HD
+ENDBRANCH  27  30
+ENDBRANCH  24  27
+ENDBRANCH  20  22
+ENDBRANCH   1  20
+TORSDOF 5
+REMARK  Name = /home/dll/NLRP3_2/src/receptor/mcc950_crystal.pdb
+REMARK  70 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: S02_2  and  N03_3
+REMARK    2  A    between atoms: S02_2  and  C19_19
+REMARK    3  A    between atoms: N05_5  and  C06_6
+REMARK    4  A    between atoms: C21_21  and  C22_22
+REMARK    5  A    between atoms: C22_22  and  C23_23
+REMARK    6  A    between atoms: C22_22  and  O24_24
+REMARK    7  A    between atoms: C22_22  and  C25_25
+REMARK    8  A    between atoms: S02_30  and  N03_31
+REMARK    9  A    between atoms: S02_30  and  C19_47
+REMARK   10  A    between atoms: N05_33  and  C06_34
+REMARK   11  A    between atoms: C21_49  and  C22_50
+REMARK   12  A    between atoms: C22_50  and  C23_51
+REMARK   13  A    between atoms: C22_50  and  O24_52
+REMARK   14  A    between atoms: C22_50  and  C25_53
+REMARK   15  A    between atoms: S02_58  and  N03_59
+REMARK   16  A    between atoms: S02_58  and  C19_75
+REMARK   17  A    between atoms: N05_61  and  C06_62
+REMARK   18  A    between atoms: C21_77  and  C22_78
+REMARK   19  A    between atoms: C22_78  and  C23_79
+REMARK   20  A    between atoms: C22_78  and  O24_80
+REMARK   21  A    between atoms: C22_78  and  C25_81
+REMARK   22  A    between atoms: S02_86  and  N03_87
+REMARK   23  A    between atoms: S02_86  and  C19_103
+REMARK   24  A    between atoms: N05_89  and  C06_90
+REMARK   25  A    between atoms: C21_105  and  C22_106
+REMARK   26  A    between atoms: C22_106  and  C23_107
+REMARK   27  A    between atoms: C22_106  and  O24_108
+REMARK   28  A    between atoms: C22_106  and  C25_109
+REMARK   29  A    between atoms: S02_114  and  N03_115
+REMARK   30  A    between atoms: S02_114  and  C19_131
+REMARK   31  A    between atoms: N05_117  and  C06_118
+REMARK   32  A    between atoms: C21_133  and  C22_134
+REMARK   33  A    between atoms: C22_134  and  C23_135
+REMARK   34  A    between atoms: C22_134  and  O24_136
+REMARK   35  A    between atoms: C22_134  and  C25_137
+REMARK   36  A    between atoms: S02_142  and  N03_143
+REMARK   37  A    between atoms: S02_142  and  C19_159
+REMARK   38  A    between atoms: N05_145  and  C06_146
+REMARK   39  A    between atoms: C21_161  and  C22_162
+REMARK   40  A    between atoms: C22_162  and  C23_163
+REMARK   41  A    between atoms: C22_162  and  O24_164
+REMARK   42  A    between atoms: C22_162  and  C25_165
+REMARK   43  A    between atoms: S02_170  and  N03_171
+REMARK   44  A    between atoms: S02_170  and  C19_187
+REMARK   45  A    between atoms: N05_173  and  C06_174
+REMARK   46  A    between atoms: C21_189  and  C22_190
+REMARK   47  A    between atoms: C22_190  and  C23_191
+REMARK   48  A    between atoms: C22_190  and  O24_192
+REMARK   49  A    between atoms: C22_190  and  C25_193
+REMARK   50  A    between atoms: S02_198  and  N03_199
+REMARK   51  A    between atoms: S02_198  and  C19_215
+REMARK   52  A    between atoms: N05_201  and  C06_202
+REMARK   53  A    between atoms: C21_217  and  C22_218
+REMARK   54  A    between atoms: C22_218  and  C23_219
+REMARK   55  A    between atoms: C22_218  and  O24_220
+REMARK   56  A    between atoms: C22_218  and  C25_221
+REMARK   57  A    between atoms: S02_226  and  N03_227
+REMARK   58  A    between atoms: S02_226  and  C19_243
+REMARK   59  A    between atoms: N05_229  and  C06_230
+REMARK   60  A    between atoms: C21_245  and  C22_246
+REMARK   61  A    between atoms: C22_246  and  C23_247
+REMARK   62  A    between atoms: C22_246  and  O24_248
+REMARK   63  A    between atoms: C22_246  and  C25_249
+REMARK   64  A    between atoms: S02_254  and  N03_255
+REMARK   65  A    between atoms: S02_254  and  C19_271
+REMARK   66  A    between atoms: N05_257  and  C06_258
+REMARK   67  A    between atoms: C21_273  and  C22_274
+REMARK   68  A    between atoms: C22_274  and  C23_275
+REMARK   69  A    between atoms: C22_274  and  O24_276
+REMARK   70  A    between atoms: C22_274  and  C25_277
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N03 8GI H1102     121.737 103.431 197.322  0.00  0.00    +0.000 N 
+ATOM      2  C04 8GI H1102     122.127 102.168 197.808  0.00  0.00    +0.000 C 
+ATOM      3  N05 8GI H1102     123.458 102.013 198.318  0.00  0.00    +0.000 N 
+ATOM      4  O18 8GI H1102     121.371 101.284 197.763  0.00  0.00    +0.000 OA
+ATOM      5  H   8GI H1102     122.372 104.183 197.356  0.00  0.00    +0.000 HD
+ATOM      6  H   8GI H1102     124.110 102.750 198.332  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   3   7
+ATOM      7  C06 8GI H1102     123.764 100.706 198.804  0.00  0.00    +0.000 A 
+ATOM      8  C07 8GI H1102     123.787  99.617 197.920  0.00  0.00    +0.000 A 
+ATOM      9  C08 8GI H1102     123.560  99.511 196.402  0.00  0.00    +0.000 C 
+ATOM     10  C09 8GI H1102     124.100  98.148 196.028  0.00  0.00    +0.000 C 
+ATOM     11  C10 8GI H1102     124.044  97.338 197.301  0.00  0.00    +0.000 C 
+ATOM     12  C11 8GI H1102     124.061  98.361 198.424  0.00  0.00    +0.000 A 
+ATOM     13  C12 8GI H1102     124.284  98.207 199.796  0.00  0.00    +0.000 A 
+ATOM     14  C13 8GI H1102     124.273  99.284 200.672  0.00  0.00    +0.000 A 
+ATOM     15  C14 8GI H1102     123.997 100.557 200.170  0.00  0.00    +0.000 A 
+ATOM     16  C15 8GI H1102     124.022 101.539 201.343  0.00  0.00    +0.000 C 
+ATOM     17  C16 8GI H1102     124.732 100.871 202.462  0.00  0.00    +0.000 C 
+ATOM     18  C17 8GI H1102     124.494  99.403 202.206  0.00  0.00    +0.000 C 
+ENDBRANCH   3   7
+BRANCH   1  20
+ATOM     19  O01 8GI H1102     119.780 105.050 196.818  0.00  0.00    +0.000 OA
+ATOM     20  S02 8GI H1102     120.220 103.667 196.693  0.00  0.00    +0.000 S 
+ATOM     21  O28 8GI H1102     119.222 102.957 197.477  0.00  0.00    +0.000 OA
+BRANCH  20  22
+ATOM     22  C19 8GI H1102     120.242 103.067 195.000  0.00  0.00    +0.000 A 
+ATOM     23  C20 8GI H1102     119.440 102.044 194.549  0.00  0.00    +0.000 A 
+ATOM     24  C21 8GI H1102     119.740 101.860 193.218  0.00  0.00    +0.000 A 
+ATOM     25  C26 8GI H1102     120.733 102.783 192.901  0.00  0.00    +0.000 A 
+ATOM     26  O27 8GI H1102     121.017 103.497 193.998  0.00  0.00    +0.000 OA
+BRANCH  24  27
+ATOM     27  C22 8GI H1102     119.082 100.831 192.308  0.00  0.00    +0.000 C 
+ATOM     28  C23 8GI H1102     119.889 100.683 191.033  0.00  0.00    +0.000 C 
+ATOM     29  C25 8GI H1102     117.667 101.265 191.947  0.00  0.00    +0.000 C 
+BRANCH  27  30
+ATOM     30  O24 8GI H1102     119.021  99.609 192.964  0.00  0.00    +0.000 OA
+ATOM     31  H   8GI H1102     119.918  99.323 193.199  0.00  0.00    +0.000 HD
+ENDBRANCH  27  30
+ENDBRANCH  24  27
+ENDBRANCH  20  22
+ENDBRANCH   1  20
+TORSDOF 5
+REMARK  Name = /home/dll/NLRP3_2/src/receptor/mcc950_crystal.pdb
+REMARK  70 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: S02_2  and  N03_3
+REMARK    2  A    between atoms: S02_2  and  C19_19
+REMARK    3  A    between atoms: N05_5  and  C06_6
+REMARK    4  A    between atoms: C21_21  and  C22_22
+REMARK    5  A    between atoms: C22_22  and  C23_23
+REMARK    6  A    between atoms: C22_22  and  O24_24
+REMARK    7  A    between atoms: C22_22  and  C25_25
+REMARK    8  A    between atoms: S02_30  and  N03_31
+REMARK    9  A    between atoms: S02_30  and  C19_47
+REMARK   10  A    between atoms: N05_33  and  C06_34
+REMARK   11  A    between atoms: C21_49  and  C22_50
+REMARK   12  A    between atoms: C22_50  and  C23_51
+REMARK   13  A    between atoms: C22_50  and  O24_52
+REMARK   14  A    between atoms: C22_50  and  C25_53
+REMARK   15  A    between atoms: S02_58  and  N03_59
+REMARK   16  A    between atoms: S02_58  and  C19_75
+REMARK   17  A    between atoms: N05_61  and  C06_62
+REMARK   18  A    between atoms: C21_77  and  C22_78
+REMARK   19  A    between atoms: C22_78  and  C23_79
+REMARK   20  A    between atoms: C22_78  and  O24_80
+REMARK   21  A    between atoms: C22_78  and  C25_81
+REMARK   22  A    between atoms: S02_86  and  N03_87
+REMARK   23  A    between atoms: S02_86  and  C19_103
+REMARK   24  A    between atoms: N05_89  and  C06_90
+REMARK   25  A    between atoms: C21_105  and  C22_106
+REMARK   26  A    between atoms: C22_106  and  C23_107
+REMARK   27  A    between atoms: C22_106  and  O24_108
+REMARK   28  A    between atoms: C22_106  and  C25_109
+REMARK   29  A    between atoms: S02_114  and  N03_115
+REMARK   30  A    between atoms: S02_114  and  C19_131
+REMARK   31  A    between atoms: N05_117  and  C06_118
+REMARK   32  A    between atoms: C21_133  and  C22_134
+REMARK   33  A    between atoms: C22_134  and  C23_135
+REMARK   34  A    between atoms: C22_134  and  O24_136
+REMARK   35  A    between atoms: C22_134  and  C25_137
+REMARK   36  A    between atoms: S02_142  and  N03_143
+REMARK   37  A    between atoms: S02_142  and  C19_159
+REMARK   38  A    between atoms: N05_145  and  C06_146
+REMARK   39  A    between atoms: C21_161  and  C22_162
+REMARK   40  A    between atoms: C22_162  and  C23_163
+REMARK   41  A    between atoms: C22_162  and  O24_164
+REMARK   42  A    between atoms: C22_162  and  C25_165
+REMARK   43  A    between atoms: S02_170  and  N03_171
+REMARK   44  A    between atoms: S02_170  and  C19_187
+REMARK   45  A    between atoms: N05_173  and  C06_174
+REMARK   46  A    between atoms: C21_189  and  C22_190
+REMARK   47  A    between atoms: C22_190  and  C23_191
+REMARK   48  A    between atoms: C22_190  and  O24_192
+REMARK   49  A    between atoms: C22_190  and  C25_193
+REMARK   50  A    between atoms: S02_198  and  N03_199
+REMARK   51  A    between atoms: S02_198  and  C19_215
+REMARK   52  A    between atoms: N05_201  and  C06_202
+REMARK   53  A    between atoms: C21_217  and  C22_218
+REMARK   54  A    between atoms: C22_218  and  C23_219
+REMARK   55  A    between atoms: C22_218  and  O24_220
+REMARK   56  A    between atoms: C22_218  and  C25_221
+REMARK   57  A    between atoms: S02_226  and  N03_227
+REMARK   58  A    between atoms: S02_226  and  C19_243
+REMARK   59  A    between atoms: N05_229  and  C06_230
+REMARK   60  A    between atoms: C21_245  and  C22_246
+REMARK   61  A    between atoms: C22_246  and  C23_247
+REMARK   62  A    between atoms: C22_246  and  O24_248
+REMARK   63  A    between atoms: C22_246  and  C25_249
+REMARK   64  A    between atoms: S02_254  and  N03_255
+REMARK   65  A    between atoms: S02_254  and  C19_271
+REMARK   66  A    between atoms: N05_257  and  C06_258
+REMARK   67  A    between atoms: C21_273  and  C22_274
+REMARK   68  A    between atoms: C22_274  and  C23_275
+REMARK   69  A    between atoms: C22_274  and  O24_276
+REMARK   70  A    between atoms: C22_274  and  C25_277
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N03 8GI I1102     117.682 201.385 120.112  0.00  0.00    +0.000 N 
+ATOM      2  C04 8GI I1102     117.982 202.669 119.617  0.00  0.00    +0.000 C 
+ATOM      3  N05 8GI I1102     119.289 202.905 119.075  0.00  0.00    +0.000 N 
+ATOM      4  O18 8GI I1102     117.175 203.505 119.681  0.00  0.00    +0.000 OA
+ATOM      5  H   8GI I1102     118.361 200.674 120.062  0.00  0.00    +0.000 HD
+ATOM      6  H   8GI I1102     119.985 202.209 119.045  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   3   7
+ATOM      7  C06 8GI I1102     119.502 204.228 118.582  0.00  0.00    +0.000 A 
+ATOM      8  C07 8GI I1102     119.480 205.317 119.465  0.00  0.00    +0.000 A 
+ATOM      9  C08 8GI I1102     119.284 205.410 120.988  0.00  0.00    +0.000 C 
+ATOM     10  C09 8GI I1102     119.749 206.805 121.350  0.00  0.00    +0.000 C 
+ATOM     11  C10 8GI I1102     119.611 207.608 120.079  0.00  0.00    +0.000 C 
+ATOM     12  C11 8GI I1102     119.664 206.587 118.956  0.00  0.00    +0.000 A 
+ATOM     13  C12 8GI I1102     119.843 206.753 117.579  0.00  0.00    +0.000 A 
+ATOM     14  C13 8GI I1102     119.877 205.676 116.703  0.00  0.00    +0.000 A 
+ATOM     15  C14 8GI I1102     119.692 204.389 117.211  0.00  0.00    +0.000 A 
+ATOM     16  C15 8GI I1102     119.748 203.410 116.037  0.00  0.00    +0.000 C 
+ATOM     17  C16 8GI I1102     120.388 204.119 114.901  0.00  0.00    +0.000 C 
+ATOM     18  C17 8GI I1102     120.068 205.570 115.163  0.00  0.00    +0.000 C 
+ENDBRANCH   3   7
+BRANCH   1  20
+ATOM     19  O01 8GI I1102     115.842 199.650 120.663  0.00  0.00    +0.000 OA
+ATOM     20  S02 8GI I1102     116.199 201.057 120.778  0.00  0.00    +0.000 S 
+ATOM     21  O28 8GI I1102     115.140 201.704 120.018  0.00  0.00    +0.000 OA
+BRANCH  20  22
+ATOM     22  C19 8GI I1102     116.225 201.659 122.470  0.00  0.00    +0.000 A 
+ATOM     23  C20 8GI I1102     115.373 202.632 122.941  0.00  0.00    +0.000 A 
+ATOM     24  C21 8GI I1102     115.694 202.835 124.264  0.00  0.00    +0.000 A 
+ATOM     25  C26 8GI I1102     116.749 201.975 124.557  0.00  0.00    +0.000 A 
+ATOM     26  O27 8GI I1102     117.050 201.279 123.452  0.00  0.00    +0.000 OA
+BRANCH  24  27
+ATOM     27  C22 8GI I1102     114.997 203.823 125.191  0.00  0.00    +0.000 C 
+ATOM     28  C23 8GI I1102     115.824 204.021 126.445  0.00  0.00    +0.000 C 
+ATOM     29  C25 8GI I1102     113.621 203.304 125.586  0.00  0.00    +0.000 C 
+BRANCH  27  30
+ATOM     30  O24 8GI I1102     114.845 205.038 124.537  0.00  0.00    +0.000 OA
+ATOM     31  H   8GI I1102     115.716 205.378 124.280  0.00  0.00    +0.000 HD
+ENDBRANCH  27  30
+ENDBRANCH  24  27
+ENDBRANCH  20  22
+ENDBRANCH   1  20
+TORSDOF 5
+REMARK  Name = /home/dll/NLRP3_2/src/receptor/mcc950_crystal.pdb
+REMARK  70 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: S02_2  and  N03_3
+REMARK    2  A    between atoms: S02_2  and  C19_19
+REMARK    3  A    between atoms: N05_5  and  C06_6
+REMARK    4  A    between atoms: C21_21  and  C22_22
+REMARK    5  A    between atoms: C22_22  and  C23_23
+REMARK    6  A    between atoms: C22_22  and  O24_24
+REMARK    7  A    between atoms: C22_22  and  C25_25
+REMARK    8  A    between atoms: S02_30  and  N03_31
+REMARK    9  A    between atoms: S02_30  and  C19_47
+REMARK   10  A    between atoms: N05_33  and  C06_34
+REMARK   11  A    between atoms: C21_49  and  C22_50
+REMARK   12  A    between atoms: C22_50  and  C23_51
+REMARK   13  A    between atoms: C22_50  and  O24_52
+REMARK   14  A    between atoms: C22_50  and  C25_53
+REMARK   15  A    between atoms: S02_58  and  N03_59
+REMARK   16  A    between atoms: S02_58  and  C19_75
+REMARK   17  A    between atoms: N05_61  and  C06_62
+REMARK   18  A    between atoms: C21_77  and  C22_78
+REMARK   19  A    between atoms: C22_78  and  C23_79
+REMARK   20  A    between atoms: C22_78  and  O24_80
+REMARK   21  A    between atoms: C22_78  and  C25_81
+REMARK   22  A    between atoms: S02_86  and  N03_87
+REMARK   23  A    between atoms: S02_86  and  C19_103
+REMARK   24  A    between atoms: N05_89  and  C06_90
+REMARK   25  A    between atoms: C21_105  and  C22_106
+REMARK   26  A    between atoms: C22_106  and  C23_107
+REMARK   27  A    between atoms: C22_106  and  O24_108
+REMARK   28  A    between atoms: C22_106  and  C25_109
+REMARK   29  A    between atoms: S02_114  and  N03_115
+REMARK   30  A    between atoms: S02_114  and  C19_131
+REMARK   31  A    between atoms: N05_117  and  C06_118
+REMARK   32  A    between atoms: C21_133  and  C22_134
+REMARK   33  A    between atoms: C22_134  and  C23_135
+REMARK   34  A    between atoms: C22_134  and  O24_136
+REMARK   35  A    between atoms: C22_134  and  C25_137
+REMARK   36  A    between atoms: S02_142  and  N03_143
+REMARK   37  A    between atoms: S02_142  and  C19_159
+REMARK   38  A    between atoms: N05_145  and  C06_146
+REMARK   39  A    between atoms: C21_161  and  C22_162
+REMARK   40  A    between atoms: C22_162  and  C23_163
+REMARK   41  A    between atoms: C22_162  and  O24_164
+REMARK   42  A    between atoms: C22_162  and  C25_165
+REMARK   43  A    between atoms: S02_170  and  N03_171
+REMARK   44  A    between atoms: S02_170  and  C19_187
+REMARK   45  A    between atoms: N05_173  and  C06_174
+REMARK   46  A    between atoms: C21_189  and  C22_190
+REMARK   47  A    between atoms: C22_190  and  C23_191
+REMARK   48  A    between atoms: C22_190  and  O24_192
+REMARK   49  A    between atoms: C22_190  and  C25_193
+REMARK   50  A    between atoms: S02_198  and  N03_199
+REMARK   51  A    between atoms: S02_198  and  C19_215
+REMARK   52  A    between atoms: N05_201  and  C06_202
+REMARK   53  A    between atoms: C21_217  and  C22_218
+REMARK   54  A    between atoms: C22_218  and  C23_219
+REMARK   55  A    between atoms: C22_218  and  O24_220
+REMARK   56  A    between atoms: C22_218  and  C25_221
+REMARK   57  A    between atoms: S02_226  and  N03_227
+REMARK   58  A    between atoms: S02_226  and  C19_243
+REMARK   59  A    between atoms: N05_229  and  C06_230
+REMARK   60  A    between atoms: C21_245  and  C22_246
+REMARK   61  A    between atoms: C22_246  and  C23_247
+REMARK   62  A    between atoms: C22_246  and  O24_248
+REMARK   63  A    between atoms: C22_246  and  C25_249
+REMARK   64  A    between atoms: S02_254  and  N03_255
+REMARK   65  A    between atoms: S02_254  and  C19_271
+REMARK   66  A    between atoms: N05_257  and  C06_258
+REMARK   67  A    between atoms: C21_273  and  C22_274
+REMARK   68  A    between atoms: C22_274  and  C23_275
+REMARK   69  A    between atoms: C22_274  and  O24_276
+REMARK   70  A    between atoms: C22_274  and  C25_277
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N03 8GI J1102      97.352 172.172 195.744  0.00  0.00    +0.000 N 
+ATOM      2  C04 8GI J1102      96.264 171.423 196.235  0.00  0.00    +0.000 C 
+ATOM      3  N05 8GI J1102      96.522 170.125 196.787  0.00  0.00    +0.000 N 
+ATOM      4  O18 8GI J1102      95.190 171.865 196.159  0.00  0.00    +0.000 OA
+ATOM      5  H   8GI J1102      98.263 171.803 195.804  0.00  0.00    +0.000 HD
+ATOM      6  H   8GI J1102      97.425 169.735 196.827  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   3   7
+ATOM      7  C06 8GI J1102      95.367 169.442 197.274  0.00  0.00    +0.000 A 
+ATOM      8  C07 8GI J1102      94.353 169.056 196.385  0.00  0.00    +0.000 A 
+ATOM      9  C08 8GI J1102      94.207 169.195 194.860  0.00  0.00    +0.000 C 
+ATOM     10  C09 8GI J1102      93.085 168.246 194.495  0.00  0.00    +0.000 C 
+ATOM     11  C10 8GI J1102      92.277 168.086 195.760  0.00  0.00    +0.000 C 
+ATOM     12  C11 8GI J1102      93.236 168.420 196.889  0.00  0.00    +0.000 A 
+ATOM     13  C12 8GI J1102      93.136 168.201 198.267  0.00  0.00    +0.000 A 
+ATOM     14  C13 8GI J1102      94.142 168.572 199.149  0.00  0.00    +0.000 A 
+ATOM     15  C14 8GI J1102      95.275 169.214 198.646  0.00  0.00    +0.000 A 
+ATOM     16  C15 8GI J1102      96.196 169.531 199.826  0.00  0.00    +0.000 C 
+ATOM     17  C16 8GI J1102      95.763 168.682 200.963  0.00  0.00    +0.000 C 
+ATOM     18  C17 8GI J1102      94.299 168.443 200.691  0.00  0.00    +0.000 C 
+ENDBRANCH   3   7
+BRANCH   1  20
+ATOM     19  O01 8GI J1102      98.291 174.518 195.186  0.00  0.00    +0.000 OA
+ATOM     20  S02 8GI J1102      97.116 173.667 195.067  0.00  0.00    +0.000 S 
+ATOM     21  O28 8GI J1102      96.118 174.418 195.813  0.00  0.00    +0.000 OA
+BRANCH  20  22
+ATOM     22  C19 8GI J1102      96.580 173.410 193.371  0.00  0.00    +0.000 A 
+ATOM     23  C20 8GI J1102      95.366 173.841 192.887  0.00  0.00    +0.000 A 
+ATOM     24  C21 8GI J1102      95.306 173.460 191.567  0.00  0.00    +0.000 A 
+ATOM     25  C26 8GI J1102      96.497 172.794 191.288  0.00  0.00    +0.000 A 
+ATOM     26  O27 8GI J1102      97.246 172.778 192.399  0.00  0.00    +0.000 OA
+BRANCH  24  27
+ATOM     27  C22 8GI J1102      94.139 173.738 190.628  0.00  0.00    +0.000 C 
+ATOM     28  C23 8GI J1102      94.270 172.888 189.380  0.00  0.00    +0.000 C 
+ATOM     29  C25 8GI J1102      94.118 175.207 190.224  0.00  0.00    +0.000 C 
+BRANCH  27  30
+ATOM     30  O24 8GI J1102      92.948 173.436 191.274  0.00  0.00    +0.000 OA
+ATOM     31  H   8GI J1102      92.950 172.502 191.536  0.00  0.00    +0.000 HD
+ENDBRANCH  27  30
+ENDBRANCH  24  27
+ENDBRANCH  20  22
+ENDBRANCH   1  20
+TORSDOF 5
